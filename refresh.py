@@ -2,6 +2,7 @@
 Network failure never replaces validated data; news and stats are independent.
 """
 import argparse, csv, datetime as dt, json, re, shutil, tempfile, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from pathlib import Path
 from prepare_data import prepare
 from prepare_players import transform
@@ -10,7 +11,9 @@ ROOT=Path(__file__).resolve().parent
 GAMES='https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv'
 PLAYERS='https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_{}.csv.gz'
 NEWS='https://www.espn.com/espn/rss/nfl/news'
-NEWS_ALT='https://sports.espn.go.com/espn/rss/nfl/news'
+CBS='https://www.cbssports.com/rss/headlines/nfl'
+NFL='https://www.nfl.com/news/series/all-news'
+SOURCES={'ESPN': {'www.espn.com','espn.com','www.espn.in','www.espn.co.uk'}, 'CBS Sports': {'www.cbssports.com','cbssports.com'}, 'NFL.com': {'www.nfl.com','nfl.com','amp.nfl.com','fantasy-www.nfl.com'}}
 STAMP=lambda:dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M')
 def fetch(url):
     req=urllib.request.Request(url,headers={'User-Agent':'SNAPLINE portfolio research feed/1.0','Accept':'*/*'})
@@ -43,21 +46,65 @@ def category(title):
     if re.search(r'\b(fantasy|waiver|start or sit|lineup|rankings)\b',title,re.I):return 'fantasy'
     if re.search(r'\b(playoff\w*|outlook|preview|standings|clinches|eliminat\w*|power rankings|trade|coach|depth chart)\b',title,re.I):return 'team outlook'
     return 'league news'
-def news_update(data=None):
-    if data is None:
-        errors=[]
-        for url in (NEWS,NEWS_ALT):
-            try:
-                candidate=fetch(url);ET.fromstring(candidate);data=candidate;break
-            except Exception as e:errors.append(str(e))
-        if data is None:raise ValueError('ESPN RSS unavailable: '+', '.join(errors))
-    root=ET.fromstring(data); items=[]; seen=set()
+def article(title,url,date,source):
+    url=urllib.parse.urljoin('https://www.nfl.com/',url) if source=='NFL.com' else url.replace('http://','https://',1)
+    parsed=urllib.parse.urlparse(url)
+    if not title or parsed.hostname not in SOURCES[source] or parsed.scheme!='https':return None
+    return {'title':title,'url':url,'date':date,'category':category(title),'source':source}
+
+def parse_rss(data,source):
+    root=ET.fromstring(data);items=[]
     for node in root.findall('./channel/item'):
-        title=(node.findtext('title') or '').strip();url=(node.findtext('link') or '').strip().replace('http://','https://',1)
-        if not title or urllib.parse.urlparse(url).hostname not in ('www.espn.com','espn.com','www.espn.in','www.espn.co.uk') or urllib.parse.urlparse(url).scheme!='https' or url in seen:continue
-        seen.add(url);items.append({'title':title,'url':url,'date':(node.findtext('pubDate') or 'Date unavailable').strip(),'category':category(title)})
-    if not items:raise ValueError('No ESPN feed items; preserving previous headlines')
-    js(ROOT/'news.js','NEWS_DATA',{'retrieved':STAMP(),'source':'ESPN NFL RSS','items':items[:25]})
+        item=article((node.findtext('title') or '').strip(),(node.findtext('link') or '').strip(),(node.findtext('pubDate') or 'Date unavailable').strip(),source)
+        if item:items.append(item)
+    return items
+
+class NFLNewsParser(HTMLParser):
+    """Read only article-link labels from the public NFL news index, never article text."""
+    def __init__(self):super().__init__();self.current=None;self.items=[];self.heading=0
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag=='a':
+            u=urllib.parse.urljoin('https://www.nfl.com/',attrs.get('href',''));p=urllib.parse.urlparse(u)
+            self.current={'url':u,'text':[],'head':[],'label':attrs.get('aria-label','')} if p.hostname in SOURCES['NFL.com'] and re.fullmatch(r'/news/[a-z0-9][a-z0-9-]{15,}/?',p.path) else None
+            self.heading=0
+        elif self.current and tag in ('h2','h3','h4'):self.heading+=1
+    def handle_data(self,data):
+        if self.current:
+            self.current['text'].append(data)
+            if self.heading:self.current['head'].append(data)
+    def handle_endtag(self,tag):
+        if tag in ('h2','h3','h4') and self.heading:self.heading-=1
+        if tag=='a' and self.current:
+            c=self.current;title=' '.join(' '.join(c['head'] or ([c['label']] if c['label'] else c['text'])).split());self.current=None
+            if 20<=len(title)<=170 and not title.lower().startswith(('read more','watch','image:')):
+                item=article(title,c['url'],'Publication date not supplied','NFL.com')
+                if item:self.items.append(item)
+
+def news_update(data=None):
+    items=[];errors=[]
+    if data is not None:items=parse_rss(data,'ESPN')
+    else:
+        for source,url in [('ESPN',NEWS),('CBS Sports',CBS)]:
+            try:
+                found=parse_rss(fetch(url),source)
+                if not found:raise ValueError('No headline items')
+                items.extend(found[:15])
+            except Exception as e:errors.append(source+': '+str(e))
+        try:
+            parser=NFLNewsParser();parser.feed(fetch(NFL).decode('utf-8',errors='replace'))
+            if not parser.items:raise ValueError('No article links')
+            items.extend(parser.items[:20])
+        except Exception as e:errors.append('NFL.com: '+str(e))
+    if not items:raise ValueError('All news sources unavailable: '+', '.join(errors))
+    for error in errors:print('::warning::News source unavailable: '+error)
+    # Maintain per-provider recent items if a provider temporarily fails.
+    previous=readjs(ROOT/'news.js');successful={i['source'] for i in items}
+    items.extend(i for i in previous.get('items',[]) if i.get('source') and i['source'] not in successful)
+    seen=set();unique=[]
+    for i in items:
+        if i['url'] not in seen:seen.add(i['url']);unique.append(i)
+    js(ROOT/'news.js','NEWS_DATA',{'retrieved':STAMP(),'source':'Publisher headline feeds / public index','items':unique[:40],'sources_refreshed':sorted(successful)})
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--news-only',action='store_true');p.add_argument('--stats-only',action='store_true');p.add_argument('--news-file',type=Path);args=p.parse_args()
     errors=[]

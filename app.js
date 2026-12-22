@@ -56,7 +56,7 @@ function renderTeam(){
  }
  const gs=rawGames.filter(g=>g.season===season);$('leagueGames').textContent=gs.length;$('leagueScoring').textContent=fmt(mean(gs,g=>g.home_score+g.away_score))+' points / game';
  const lead=A.winPct===B.winPct?null:A.winPct>B.winPct?A:B;
- $('comparisonText').textContent=lead?lead.team+' has the higher winning percentage in '+season+'. Compare scoring and opponent context to see what separates the two teams.':'Both teams has the same winning percentage in '+season+'. Scoring and close-game results provide more context.';
+ $('comparisonText').textContent=lead?lead.team+' hold the higher winning percentage in '+season+'. Compare scoring and opponent context to see what separates the two teams.':'Both teams has the same winning percentage in '+season+'. Scoring and close-game results provide more context.';
  $('headlineStat').innerHTML='<strong>'+fmt(Math.abs(A.winPct-B.winPct)*100)+' pp</strong><span>Difference in winning percentage</span>';
  const metrics=[['Win percentage','winPct',pct],['Points scored / game','ppg',fmt],['Points allowed / game','papg',fmt],['Point differential','margin',signed],['Close game win %','close',pct],['Opponent win %','sos',pct]];
  $('compareRows').innerHTML=metrics.map(([title,k,f])=>{
@@ -128,9 +128,9 @@ renderTeam();renderFantasy();
 
 function renderNews(){
  const n=NEWS_DATA, filters=$('newsFilter'), current=filters.value;
- $('newsStatus').textContent=n.retrieved?'ESPN feed retrieved '+n.retrieved+' UTC':'Feed awaiting first successful refresh';
+ $('newsStatus').textContent=n.retrieved?'NEWS CHECKED '+n.retrieved+' UTC' + (n.sources_refreshed?.length?' · '+n.sources_refreshed.join(', '):' · source-linked snapshot'):'Feed awaiting first successful refresh';
  const articles=n.items.filter(a=>current==='all'||a.category===current);
- const hostOK=url=>{try{return ['www.espn.com','espn.com','www.espn.in','www.espn.co.uk'].includes(new URL(url).hostname)&&new URL(url).protocol==='https:'}catch{return false}};
- $('newsList').innerHTML=articles.filter(a=>hostOK(a.url)).map(a=>'<article class="news-story"><div class="news-meta"><span>'+escape(a.category.toUpperCase())+'</span><span>ESPN · '+escape(a.date)+'</span></div><h3><a href="'+escape(a.url)+'" target="_blank" rel="noopener noreferrer">'+escape(a.title)+' ↗</a></h3></article>').join('')||'<p class="section-copy">No matching headlines in this snapshot. Visit ESPN or NFL.com below for current coverage.</p>';
+ const hostOK=url=>{try{return ['www.espn.com','espn.com','www.espn.in','www.espn.co.uk','www.cbssports.com','cbssports.com','www.nfl.com','nfl.com','amp.nfl.com','fantasy-www.nfl.com'].includes(new URL(url).hostname)&&new URL(url).protocol==='https:'}catch{return false}};
+ $('newsList').innerHTML=articles.filter(a=>hostOK(a.url)).map(a=>'<article class="news-story"><div class="news-meta"><span>'+escape(a.category.toUpperCase())+'</span><span>'+escape(a.source||'ESPN')+' · '+escape(a.date)+'</span></div><h3><a href="'+escape(a.url)+'" target="_blank" rel="noopener noreferrer">'+escape(a.title)+' ↗</a></h3></article>').join('')||'<p class="section-copy">No matching headlines in this snapshot. Visit the original publishers below for current coverage.</p>';
 }
 $('newsFilter').onchange=renderNews;renderNews();
