@@ -9,6 +9,17 @@ const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const byCode=Object.fromEntries(TEAMS.map(t=>[t.code,t]));
 const rawGames=GAME_ROWS.map(r=>Object.fromEntries(GAME_COLUMNS.map((c,i)=>[c,r[i]])));
 const playerRows=PLAYER_ROWS.map(r=>Object.fromEntries(PLAYER_COLUMNS.map((c,i)=>[c,r[i]])));
+const seasons=[...new Set(rawGames.map(g=>g.season))].sort((a,b)=>b-a);
+const fantasySeason=Number(playerRows[0].game_id.split('_')[0]);
+const fantasyWeek=Math.max(...playerRows.map(p=>p.week));
+$('season').innerHTML=seasons.map(y=>'<option>'+y+'</option>').join('');
+$('seasonsLabel').textContent=seasons.at(-1)+' — '+seasons[0]+' REGULAR SEASONS';
+$('totalGames').textContent=TEAMS.length+' TEAMS / '+rawGames.length.toLocaleString()+' GAMES';
+$('fantasyLabel').textContent=fantasySeason+' REGULAR SEASON · '+new Set(playerRows.map(p=>p.player_id)).size+' PLAYERS';
+$('fantasyFile').textContent=fantasySeason+' / REG';
+$('dataAsOf').textContent='RESULTS THROUGH '+rawGames.map(g=>g.gameday).sort().at(-1);
+$('fantasyAsOf').textContent='Fantasy data through week '+fantasyWeek+' · Completed games only';
+$('snapshotNote').textContent='Data retrieved '+DATA_STATUS.stats_retrieved+' UTC. Latest completed game: '+rawGames.map(g=>g.gameday).sort().at(-1)+'.';
 const result=m=>m>0?'W':m<0?'L':'T';
 const color=r=>({W:'win',L:'loss',T:'tie'}[r]);
 const opts=TEAMS.map(t=>'<option value="'+t.code+'">'+escape(t.team)+'</option>').join('');
@@ -34,7 +45,7 @@ function summarize(season){
  for(const t of Object.values(out))t.sos=mean(t.games,g=>out[g.opp].winPct);
  return out;
 }
-let stats=summarize(2025);
+let stats=summarize(seasons[0]);
 function renderTeam(){
  const season=+$('season').value;stats=summarize(season);
  const A=stats[$('teamA').value],B=stats[$('teamB').value];
@@ -45,7 +56,7 @@ function renderTeam(){
  }
  const gs=rawGames.filter(g=>g.season===season);$('leagueGames').textContent=gs.length;$('leagueScoring').textContent=fmt(mean(gs,g=>g.home_score+g.away_score))+' points / game';
  const lead=A.winPct===B.winPct?null:A.winPct>B.winPct?A:B;
- $('comparisonText').textContent=lead?lead.team+' finished with the higher winning percentage in '+season+'. Compare scoring and opponent context to see what separated the two teams.':'Both teams finished with the same winning percentage in '+season+'. Scoring and close-game results provide more context.';
+ $('comparisonText').textContent=lead?lead.team+' has the higher winning percentage in '+season+'. Compare scoring and opponent context to see what separates the two teams.':'Both teams has the same winning percentage in '+season+'. Scoring and close-game results provide more context.';
  $('headlineStat').innerHTML='<strong>'+fmt(Math.abs(A.winPct-B.winPct)*100)+' pp</strong><span>Difference in winning percentage</span>';
  const metrics=[['Win percentage','winPct',pct],['Points scored / game','ppg',fmt],['Points allowed / game','papg',fmt],['Point differential','margin',signed],['Close game win %','close',pct],['Opponent win %','sos',pct]];
  $('compareRows').innerHTML=metrics.map(([title,k,f])=>{
@@ -59,7 +70,7 @@ function activeTeam(){return stats[$('team'+tape).value]}
 function renderTape(){
  const t=activeTeam();$('tapeA').setAttribute('aria-pressed',tape==='A');$('tapeB').setAttribute('aria-pressed',tape==='B');$('chartTeam').textContent=t.code+' / '+$('season').value;
  if(!t.games.some(g=>g.week===pickedWeek))pickedWeek=t.games.at(-1).week;
- $('weekStrip').innerHTML=Array.from({length:18},(_,i)=>{const g=t.games.find(g=>g.week===i+1);return '<button data-week="'+(i+1)+'" '+(!g?'disabled':'')+' class="'+(g?color(g.result):'bye')+(pickedWeek===i+1?' selected':'')+'" aria-label="Week '+(i+1)+' '+(g?g.result:'no game')+'"><small>'+String(i+1).padStart(2,'0')+'</small><b>'+(g?g.result:'BYE')+'</b></button>'}).join('');
+ $('weekStrip').innerHTML=Array.from({length:Math.max(...rawGames.filter(g=>g.season===+$('season').value).map(g=>g.week))},(_,i)=>{const g=t.games.find(g=>g.week===i+1);return '<button data-week="'+(i+1)+'" '+(!g?'disabled':'')+' class="'+(g?color(g.result):'bye')+(pickedWeek===i+1?' selected':'')+'" aria-label="Week '+(i+1)+' '+(g?g.result:'no game')+'"><small>'+String(i+1).padStart(2,'0')+'</small><b>'+(g?g.result:'—')+'</b></button>'}).join('');
  $('weekStrip').querySelectorAll('button:not(:disabled)').forEach(b=>b.onclick=()=>{pickedWeek=+b.dataset.week;renderTape()});
  const g=t.games.find(g=>g.week===pickedWeek);$('detailWeek').textContent='WEEK '+g.week;
  $('detailBody').innerHTML='<div class="detail-date">'+g.gameday+' / '+g.venue+'</div><div class="detail-score"><div><span>'+t.code+'</span><strong>'+g.pf+'</strong></div><div><span>'+g.opp+'</span><strong>'+g.pa+'</strong></div></div><div class="detail-highlight">'+(g.result==='W'?'WIN':g.result==='L'?'LOSS':'TIE')+' · '+signed(g.margin)+' point margin</div><div class="detail-meta">'+escape(byCode[g.opp].team)+'<br>'+ (g.overtime?'Overtime · ':'')+(g.div_game?'Divisional opponent':'Non-divisional opponent')+'</div>';
@@ -101,7 +112,7 @@ function renderFantasy(){
  const p=fantasyRanks.find(p=>p.id===selectedPlayer);
  if(!p){$('playerDetail').innerHTML='<p class="empty-results">Choose different filters to inspect a player.</p>';return}
  const max=Math.max(...p.games.map(g=>Math.abs(g.points)),1);
- const weeks=Array.from({length:18},(_,i)=>{const g=p.games.find(g=>g.week===i+1);return '<div class="fantasy-week"><span>W'+String(i+1).padStart(2,'0')+'</span>'+(g?'<div title="'+escape(g.team)+' · '+fmt(g.points,2)+' pts"><i class="'+(g.points<0?'negative':'')+'" style="width:'+Math.abs(g.points)/max*100+'%"></i></div><b>'+fmt(g.points)+'</b>':'<span class="absent">—</span><b>—</b>')+'</div>'}).join('');
+ const weeks=Array.from({length:fantasyWeek},(_,i)=>{const g=p.games.find(g=>g.week===i+1);return '<div class="fantasy-week"><span>W'+String(i+1).padStart(2,'0')+'</span>'+(g?'<div title="'+escape(g.team)+' · '+fmt(g.points,2)+' pts"><i class="'+(g.points<0?'negative':'')+'" style="width:'+Math.abs(g.points)/max*100+'%"></i></div><b>'+fmt(g.points)+'</b>':'<span class="absent">—</span><b>—</b>')+'</div>'}).join('');
  $('playerDetail').innerHTML='<div class="player-body"><div class="player-meta">'+escape(p.team)+' / '+p.pos+'</div><h3>'+escape(p.name)+'</h3><div class="fantasy-stats"><div><strong>'+fmt(p.total)+'</strong><span>TOTAL POINTS</span></div><div><strong>'+fmt(p.avg)+'</strong><span>PTS / GAME*</span></div><div><strong>'+fmt(p.sd)+'</strong><span>WEEKLY STD DEV</span></div><div><strong>'+pct(p.boom)+'</strong><span>20+ POINT RATE</span></div></div><div class="weekly-title"><span>WEEKLY FANTASY POINTS</span><span>PTS</span></div>'+weeks+'</div>';
 }
 ['season','teamA','teamB'].forEach(id=>$(id).onchange=renderTeam);
@@ -111,6 +122,15 @@ $('resultFilter').onchange=renderTape;['conference','rankMetric'].forEach(id=>$(
 ['scoring','position','fantasyRank','minGames'].forEach(id=>$(id).onchange=renderFantasy);$('playerSearch').oninput=renderFantasy;
 $('exportGames').onclick=()=>csv('snapline-game-log.csv',['season','team','week','opponent','venue','result','points_for','points_against','margin','running_diff'],filteredLog.map(g=>[g.season,activeTeam().code,g.week,g.opp,g.venue,g.result,g.pf,g.pa,g.margin,g.running]));
 $('exportLeague').onclick=()=>csv('snapline-team-rankings.csv',['season','team','record','win_pct','points_per_game','points_allowed_per_game','point_diff','close_win_pct','opponent_win_pct'],leagueRanks.map(t=>[$('season').value,t.team,t.record,t.winPct,t.ppg,t.papg,t.margin,t.close,t.sos]));
-$('exportFantasy').onclick=()=>csv('snapline-fantasy-rankings.csv',['season','reception_points','player','position','teams','recorded_games','total','points_per_game','weekly_std_dev','rate_20_plus'],fantasyRanks.map(p=>[2025,$('scoring').value,p.name,p.pos,p.team,p.games.length,fmt(p.total,2),fmt(p.avg,2),fmt(p.sd,2),fmt(p.boom,4)]));
+$('exportFantasy').onclick=()=>csv('snapline-fantasy-rankings.csv',['season','reception_points','player','position','teams','recorded_games','total','points_per_game','weekly_std_dev','rate_20_plus'],fantasyRanks.map(p=>[fantasySeason,$('scoring').value,p.name,p.pos,p.team,p.games.length,fmt(p.total,2),fmt(p.avg,2),fmt(p.sd,2),fmt(p.boom,4)]));
 window.addEventListener('resize',()=>drawTrend(activeTeam().games));
 renderTeam();renderFantasy();
+
+function renderNews(){
+ const n=NEWS_DATA, filters=$('newsFilter'), current=filters.value;
+ $('newsStatus').textContent=n.retrieved?'ESPN feed retrieved '+n.retrieved+' UTC':'Feed awaiting first successful refresh';
+ const articles=n.items.filter(a=>current==='all'||a.category===current);
+ const hostOK=url=>{try{return ['www.espn.com','espn.com','www.espn.in','www.espn.co.uk'].includes(new URL(url).hostname)&&new URL(url).protocol==='https:'}catch{return false}};
+ $('newsList').innerHTML=articles.filter(a=>hostOK(a.url)).map(a=>'<article class="news-story"><div class="news-meta"><span>'+escape(a.category.toUpperCase())+'</span><span>ESPN · '+escape(a.date)+'</span></div><h3><a href="'+escape(a.url)+'" target="_blank" rel="noopener noreferrer">'+escape(a.title)+' ↗</a></h3></article>').join('')||'<p class="section-copy">No matching headlines in this snapshot. Visit ESPN or NFL.com below for current coverage.</p>';
+}
+$('newsFilter').onchange=renderNews;renderNews();

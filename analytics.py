@@ -26,4 +26,4 @@ def analyze(root=ROOT):
 if __name__=='__main__':
     report=analyze()
     with (ROOT/'report.json').open('w') as f:json.dump(report,f,indent=2)
-    print('Completed seven analyses for 32 teams and four regular seasons.')
+    print('Completed seven analyses for 32 teams and the available regular seasons.')

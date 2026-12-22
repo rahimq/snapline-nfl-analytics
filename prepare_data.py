@@ -6,7 +6,7 @@ COLUMNS = ('game_id','season','week','gameday','away_team','away_score','home_te
 def prepare(source, out_dir=ROOT):
     with Path(source).open(newline='',encoding='utf-8-sig') as f:
         rows = [dict((key,r[key]) for key in COLUMNS) for r in csv.DictReader(f)
-                if r['game_type']=='REG' and r['season'] in {'2022','2023','2024','2025'}
+                if r['game_type']=='REG' and 2022 <= int(r['season']) <= 2100
                 and r['home_score'] and r['away_score']]
     rows.sort(key=lambda r:(r['season'],int(r['week']),r['gameday'],r['game_id']))
     if len(rows)!=len({r['game_id'] for r in rows}): raise ValueError('Duplicate game IDs')

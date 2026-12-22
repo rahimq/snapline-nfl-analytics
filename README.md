@@ -11,7 +11,7 @@ How can an analyst turn a large sports dataset into a decision-support tool with
 | Module | What it demonstrates |
 |---|---|
 | Fantasy board | Standard, half-PPR and full-PPR scoring; player search; position and minimum-game filters; total points, points/game and 20+ point rate; weekly variation and CSV export |
-| Matchup desk | Comparison of 32 NFL teams across 2022–2025, including record, points per game, point differential and close-game results |
+| Matchup desk | Comparison of 32 NFL teams across 2022–2026, including record, points per game, point differential and close-game results |
 | Season tape | Cumulative point differential, weekly game details and filtered game logs |
 | League table | Conference filters, metric sorting, opponent context and CSV export |
 
@@ -27,9 +27,9 @@ nflverse datasets → Python extraction and validation → relational SQLite mod
 
 ## Data and scoring
 
-Historical games: [nflverse/nfldata schedule and results](https://github.com/nflverse/nfldata/blob/master/data/games.csv), maintained by the nflverse community. Extracted on December 22, 2026. 1,087 completed regular-season games: 271 in 2022 and 272 in each of 2023–2025. Playoffs, unplayed games and betting fields removed. Ties count as half a win, and close games have an absolute margin of at most eight points.
+Historical games: [nflverse/nfldata schedule and results](https://github.com/nflverse/nfldata/blob/master/data/games.csv), maintained by the nflverse community. Extracted on December 22, 2026. 1,311 completed regular-season games in the initial December 22, 2026 snapshot: 271 in 2022, 272 in each of 2023–2025, and 224 in 2026 through December 21. Playoffs, unplayed games and betting fields removed. Ties count as half a win, and close games have an absolute margin of at most eight points.
 
-Player data: [nflverse weekly player statistics release](https://github.com/nflverse/nflverse-data/releases/tag/stats_player), 2025 regular season, 6,041 player-game rows spanning 611 distinct QB/RB/WR/TE players. [Field dictionary](https://nflreadr.nflverse.com/articles/dictionary_player_stats.html). Derived and reduced for this project; attributed to the nflverse community under its data release terms. No player images or logos included.
+Player data: [nflverse weekly player statistics release](https://github.com/nflverse/nflverse-data/releases/tag/stats_player), 2026 regular season (initial snapshot: 5,029 player-game rows spanning 611 distinct QB/RB/WR/TE players). [Field dictionary](https://nflreadr.nflverse.com/articles/dictionary_player_stats.html). Derived and reduced for this project; attributed to the nflverse community under its data release terms. No player images or logos included.
 
 Fantasy points are **historical custom scoring**, not forecasts or a guarantee of any platform's exact settings:
 
@@ -51,7 +51,7 @@ python analytics.py
 python tests.py
 ```
 
-To refresh source data, first download the schedule CSV and 2025 weekly player CSV or CSV.gz from the source links above, then run the preparation scripts with those local filenames. See each script's usage. The snapshot intentionally limits dates to completed 2022–2025 results and 2025 fantasy production.
+To refresh source data, first download the schedule CSV and latest weekly player CSV or CSV.gz from the source links above, then run the preparation scripts with those local filenames. See each script's usage. The snapshot includes completed 2022 onward game results and latest-season fantasy production.
 
 | File | Purpose |
 |---|---|
@@ -63,6 +63,10 @@ To refresh source data, first download the schedule CSV and 2025 weekly player C
 
 ## Interview walkthrough
 
-Describe the problem, source, cleaning and scoring assumptions. Demo the fantasy rankings by switching scoring formats, then compare a player's weekly results. Explain why total points and points/game may tell different stories and why missing games require clear treatment. Open the SQL view and ranking query to show the calculation, and run the tests. Finish by discussing limitations and what you'd improve (multi-season player data, opponent-adjusted metrics, an automated refresh pipeline).
+Describe the problem, source, cleaning and scoring assumptions. Demo the fantasy rankings by switching scoring formats, then compare a player's weekly results. Explain why total points and points/game may tell different stories and why missing games require clear treatment. Open the SQL view and ranking query to show the calculation, and run the tests. Finish by discussing limitations and what you'd improve (multi-season player data, opponent-adjusted metrics, more data sources).
 
 This is an AI-assisted learning portfolio prototype prepared for Rahim to review, understand, validate and extend. It is independent, educational and not affiliated with the NFL or nflverse.
+
+## Scheduled ingestion and news wire
+
+`python refresh.py` pulls nflverse completed games and the newest season player release, validates joins and prevents regressions, recalculates reports, and fetches the ESPN NFL RSS headline feed. News links credit ESPN and never reproduce article bodies; keyword categories are not verified player status. NFL.com official injury reports are linked directly. Separate timestamps distinguish data and news freshness. Failed feeds retain the last successful snapshot; GitHub Actions publishes a fresh site on its schedule. No minute-by-minute live scores or injury designations are implied.

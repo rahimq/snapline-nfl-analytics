@@ -3,7 +3,7 @@ CREATE TABLE teams (
  code TEXT PRIMARY KEY, team TEXT NOT NULL, conference TEXT NOT NULL CHECK(conference IN ('AFC','NFC')), division TEXT NOT NULL
 );
 CREATE TABLE games (
- game_id TEXT PRIMARY KEY, season INTEGER NOT NULL CHECK(season BETWEEN 2022 AND 2025),
+ game_id TEXT PRIMARY KEY, season INTEGER NOT NULL CHECK(season BETWEEN 2022 AND 2100),
  week INTEGER NOT NULL CHECK(week BETWEEN 1 AND 18), gameday TEXT NOT NULL,
  away_team TEXT NOT NULL REFERENCES teams(code), away_score INTEGER NOT NULL CHECK(away_score>=0),
  home_team TEXT NOT NULL REFERENCES teams(code), home_score INTEGER NOT NULL CHECK(home_score>=0),
