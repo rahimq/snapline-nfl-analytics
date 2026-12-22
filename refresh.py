@@ -43,12 +43,13 @@ def stats_update():
         js(ROOT/'data_status.js','DATA_STATUS',{'stats_retrieved':STAMP(),'source':'nflverse','latest_season':latest})
 def category(title):
     if re.search(r'\b(injur\w*|questionable|doubtful|out for|ruled out|inactive|concussion|surgery|hamstring|ankle|knee|return to practice|IR)\b',title,re.I):return 'injury / status'
-    if re.search(r'\b(fantasy|waiver|start or sit|lineup|rankings)\b',title,re.I):return 'fantasy'
-    if re.search(r'\b(playoff\w*|outlook|preview|standings|clinches|eliminat\w*|power rankings|trade|coach|depth chart)\b',title,re.I):return 'team outlook'
+    if re.search(r'\b(fantasy|waiver|start or sit|lineup)\b',title,re.I):return 'fantasy'
+    if re.search(r'\b(playoff\w*|outlook|preview|standings|clinch\w*|eliminat\w*|power rankings|trade|coach|depth chart|seed|race|picks and score predictions)\b',title,re.I):return 'team outlook'
     return 'league news'
 def article(title,url,date,source):
     url=urllib.parse.urljoin('https://www.nfl.com/',url) if source=='NFL.com' else url.replace('http://','https://',1)
     parsed=urllib.parse.urlparse(url)
+    if re.search(r'\b(betmgm|draftkings|fanduel|sportsbook|betting|bonus bet[s]?|bonus code|promo code|parlay|odds|against the spread)\b',title,re.I):return None
     if not title or parsed.hostname not in SOURCES[source] or parsed.scheme!='https':return None
     return {'title':title,'url':url,'date':date,'category':category(title),'source':source}
 
@@ -77,8 +78,14 @@ class NFLNewsParser(HTMLParser):
         if tag in ('h2','h3','h4') and self.heading:self.heading-=1
         if tag=='a' and self.current:
             c=self.current;title=' '.join(' '.join(c['head'] or ([c['label']] if c['label'] else c['text'])).split());self.current=None
-            if 20<=len(title)<=170 and not title.lower().startswith(('read more','watch','image:')):
-                item=article(title,c['url'],'Publication date not supplied','NFL.com')
+            published=re.search(r'\b(?:JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER) \d{1,2}, \d{4}\b',title,re.I)
+            date=published.group(0).title() if published else 'Publication date not supplied'
+            if published:title=title[:published.start()].strip(' .')
+            title=re.sub(r'^(NEWS|ANALYSIS|FANTASY|VIDEO)\.\s*','',title,flags=re.I)
+            # Index labels may concatenate a headline and teaser; only retain headline.
+            if '. ' in title:title=title.split('. ',1)[0].strip()
+            if 20<=len(title)<=200 and not title.lower().startswith(('read more','watch','image:')):
+                item=article(title,c['url'],date,'NFL.com')
                 if item:self.items.append(item)
 
 def news_update(data=None):
@@ -100,7 +107,7 @@ def news_update(data=None):
     for error in errors:print('::warning::News source unavailable: '+error)
     # Maintain per-provider recent items if a provider temporarily fails.
     previous=readjs(ROOT/'news.js');successful={i['source'] for i in items}
-    items.extend(i for i in previous.get('items',[]) if i.get('source') and i['source'] not in successful)
+    items.extend(i for i in previous.get('items',[]) if i.get('source') in SOURCES and i['source'] not in successful and article(i.get('title',''),i.get('url',''),i.get('date',''),i['source']))
     seen=set();unique=[]
     for i in items:
         if i['url'] not in seen:seen.add(i['url']);unique.append(i)

@@ -129,7 +129,7 @@ renderTeam();renderFantasy();
 function renderNews(){
  const n=NEWS_DATA, filters=$('newsFilter'), current=filters.value;
  $('newsStatus').textContent=n.retrieved?'NEWS CHECKED '+n.retrieved+' UTC' + (n.sources_refreshed?.length?' · '+n.sources_refreshed.join(', '):' · source-linked snapshot'):'Feed awaiting first successful refresh';
- const articles=n.items.filter(a=>current==='all'||a.category===current);
+ const articles=n.items.filter(a=>(current==='all'||a.category===current)&&!(/\b(betmgm|draftkings|fanduel|sportsbook|betting|bonus bets?|bonus code|promo code|parlay|odds|against the spread)\b/i.test(a.title))); 
  const hostOK=url=>{try{return ['www.espn.com','espn.com','www.espn.in','www.espn.co.uk','www.cbssports.com','cbssports.com','www.nfl.com','nfl.com','amp.nfl.com','fantasy-www.nfl.com'].includes(new URL(url).hostname)&&new URL(url).protocol==='https:'}catch{return false}};
  $('newsList').innerHTML=articles.filter(a=>hostOK(a.url)).map(a=>'<article class="news-story"><div class="news-meta"><span>'+escape(a.category.toUpperCase())+'</span><span>'+escape(a.source||'ESPN')+' · '+escape(a.date)+'</span></div><h3><a href="'+escape(a.url)+'" target="_blank" rel="noopener noreferrer">'+escape(a.title)+' ↗</a></h3></article>').join('')||'<p class="section-copy">No matching headlines in this snapshot. Visit the original publishers below for current coverage.</p>';
 }
