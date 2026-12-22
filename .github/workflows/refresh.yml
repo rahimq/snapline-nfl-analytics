@@ -33,10 +33,21 @@ jobs:
             git commit -m 'Refresh NFL and fantasy data snapshot'
             git push origin HEAD:main
           fi
-      - name: Prepare public dashboard
+      - name: Prepare public dashboard and fingerprint assets
         run: |
-          mkdir -p _site
-          cp index.html app.js styles.css games.js teams.js players.js news.js data_status.js _site/
+          python - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          out = Path('_site'); out.mkdir(exist_ok=True)
+          html = Path('index.html').read_text()
+          for name in ['app.js','styles.css','games.js','teams.js','players.js','news.js','data_status.js']:
+              old = Path(name)
+              data = old.read_bytes()
+              dated = old.stem + '-' + sha256(data).hexdigest()[:12] + old.suffix
+              (out / dated).write_bytes(data)
+              html = html.replace('"' + name + '"', '"' + dated + '"')
+          (out / 'index.html').write_text(html)
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
