@@ -1667,15 +1667,15 @@
     {
       "season": 2026,
       "team": "SF",
-      "games": 14,
+      "games": 15,
       "wins": 13,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
-      "win_pct": 92.86,
-      "ppg": 30.5,
+      "win_pct": 86.67,
+      "ppg": 29.07,
       "papg": 19.93,
-      "point_diff": 148,
-      "margin_per_game": 10.57
+      "point_diff": 137,
+      "margin_per_game": 9.13
     },
     {
       "season": 2026,
@@ -1718,6 +1718,19 @@
     },
     {
       "season": 2026,
+      "team": "JAX",
+      "games": 15,
+      "wins": 11,
+      "losses": 4,
+      "ties": 0,
+      "win_pct": 73.33,
+      "ppg": 27.07,
+      "papg": 17.13,
+      "point_diff": 149,
+      "margin_per_game": 9.93
+    },
+    {
+      "season": 2026,
       "team": "DEN",
       "games": 15,
       "wins": 11,
@@ -1731,19 +1744,6 @@
     },
     {
       "season": 2026,
-      "team": "JAX",
-      "games": 14,
-      "wins": 10,
-      "losses": 4,
-      "ties": 0,
-      "win_pct": 71.43,
-      "ppg": 26.86,
-      "papg": 16.64,
-      "point_diff": 143,
-      "margin_per_game": 10.21
-    },
-    {
-      "season": 2026,
       "team": "SEA",
       "games": 15,
       "wins": 10,
@@ -1754,6 +1754,19 @@
       "papg": 16.33,
       "point_diff": 114,
       "margin_per_game": 7.6
+    },
+    {
+      "season": 2026,
+      "team": "KC",
+      "games": 15,
+      "wins": 10,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 66.67,
+      "ppg": 23.87,
+      "papg": 16.53,
+      "point_diff": 110,
+      "margin_per_game": 7.33
     },
     {
       "season": 2026,
@@ -1783,32 +1796,6 @@
     },
     {
       "season": 2026,
-      "team": "KC",
-      "games": 14,
-      "wins": 9,
-      "losses": 5,
-      "ties": 0,
-      "win_pct": 64.29,
-      "ppg": 24.14,
-      "papg": 17.07,
-      "point_diff": 99,
-      "margin_per_game": 7.07
-    },
-    {
-      "season": 2026,
-      "team": "PIT",
-      "games": 14,
-      "wins": 8,
-      "losses": 5,
-      "ties": 1,
-      "win_pct": 60.71,
-      "ppg": 19.71,
-      "papg": 18.29,
-      "point_diff": 20,
-      "margin_per_game": 1.43
-    },
-    {
-      "season": 2026,
       "team": "NYG",
       "games": 14,
       "wins": 8,
@@ -1823,41 +1810,28 @@
     {
       "season": 2026,
       "team": "CAR",
-      "games": 14,
-      "wins": 8,
+      "games": 15,
+      "wins": 9,
       "losses": 6,
       "ties": 0,
-      "win_pct": 57.14,
-      "ppg": 29.0,
-      "papg": 26.71,
-      "point_diff": 32,
-      "margin_per_game": 2.29
+      "win_pct": 60.0,
+      "ppg": 28.13,
+      "papg": 25.33,
+      "point_diff": 42,
+      "margin_per_game": 2.8
     },
     {
       "season": 2026,
-      "team": "NE",
-      "games": 14,
+      "team": "PIT",
+      "games": 15,
       "wins": 8,
       "losses": 6,
-      "ties": 0,
-      "win_pct": 57.14,
-      "ppg": 22.43,
-      "papg": 21.86,
-      "point_diff": 8,
-      "margin_per_game": 0.57
-    },
-    {
-      "season": 2026,
-      "team": "CLE",
-      "games": 14,
-      "wins": 8,
-      "losses": 6,
-      "ties": 0,
-      "win_pct": 57.14,
-      "ppg": 19.14,
-      "papg": 20.0,
-      "point_diff": -12,
-      "margin_per_game": -0.86
+      "ties": 1,
+      "win_pct": 56.67,
+      "ppg": 18.8,
+      "papg": 18.13,
+      "point_diff": 10,
+      "margin_per_game": 0.67
     },
     {
       "season": 2026,
@@ -1884,6 +1858,32 @@
       "papg": 22.33,
       "point_diff": 21,
       "margin_per_game": 1.4
+    },
+    {
+      "season": 2026,
+      "team": "CLE",
+      "games": 15,
+      "wins": 8,
+      "losses": 7,
+      "ties": 0,
+      "win_pct": 53.33,
+      "ppg": 19.2,
+      "papg": 20.2,
+      "point_diff": -15,
+      "margin_per_game": -1.0
+    },
+    {
+      "season": 2026,
+      "team": "NE",
+      "games": 15,
+      "wins": 8,
+      "losses": 7,
+      "ties": 0,
+      "win_pct": 53.33,
+      "ppg": 20.93,
+      "papg": 22.67,
+      "point_diff": -26,
+      "margin_per_game": -1.73
     },
     {
       "season": 2026,
@@ -1914,106 +1914,80 @@
     {
       "season": 2026,
       "team": "TB",
-      "games": 14,
-      "wins": 5,
+      "games": 15,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
-      "win_pct": 35.71,
-      "ppg": 22.57,
-      "papg": 23.07,
-      "point_diff": -7,
-      "margin_per_game": -0.5
-    },
-    {
-      "season": 2026,
-      "team": "DAL",
-      "games": 14,
-      "wins": 5,
-      "losses": 9,
-      "ties": 0,
-      "win_pct": 35.71,
-      "ppg": 29.14,
-      "papg": 29.79,
-      "point_diff": -9,
-      "margin_per_game": -0.64
+      "win_pct": 40.0,
+      "ppg": 22.8,
+      "papg": 22.13,
+      "point_diff": 10,
+      "margin_per_game": 0.67
     },
     {
       "season": 2026,
       "team": "NYJ",
-      "games": 14,
-      "wins": 5,
+      "games": 15,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
-      "win_pct": 35.71,
-      "ppg": 21.5,
-      "papg": 23.43,
-      "point_diff": -27,
-      "margin_per_game": -1.93
+      "win_pct": 40.0,
+      "ppg": 22.33,
+      "papg": 21.87,
+      "point_diff": 7,
+      "margin_per_game": 0.47
     },
     {
       "season": 2026,
       "team": "LV",
-      "games": 14,
-      "wins": 5,
+      "games": 15,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
-      "win_pct": 35.71,
-      "ppg": 24.21,
-      "papg": 29.43,
-      "point_diff": -73,
-      "margin_per_game": -5.21
+      "win_pct": 40.0,
+      "ppg": 23.67,
+      "papg": 28.13,
+      "point_diff": -67,
+      "margin_per_game": -4.47
     },
     {
       "season": 2026,
       "team": "BAL",
-      "games": 14,
-      "wins": 4,
+      "games": 15,
+      "wins": 5,
       "losses": 9,
       "ties": 1,
-      "win_pct": 32.14,
-      "ppg": 22.14,
-      "papg": 26.14,
-      "point_diff": -56,
-      "margin_per_game": -4.0
+      "win_pct": 36.67,
+      "ppg": 22.2,
+      "papg": 25.73,
+      "point_diff": -53,
+      "margin_per_game": -3.53
+    },
+    {
+      "season": 2026,
+      "team": "DAL",
+      "games": 15,
+      "wins": 5,
+      "losses": 10,
+      "ties": 0,
+      "win_pct": 33.33,
+      "ppg": 28.8,
+      "papg": 29.8,
+      "point_diff": -15,
+      "margin_per_game": -1.0
     },
     {
       "season": 2026,
       "team": "NO",
-      "games": 14,
-      "wins": 4,
+      "games": 15,
+      "wins": 5,
       "losses": 10,
       "ties": 0,
-      "win_pct": 28.57,
-      "ppg": 22.21,
-      "papg": 27.21,
-      "point_diff": -70,
-      "margin_per_game": -5.0
-    },
-    {
-      "season": 2026,
-      "team": "ATL",
-      "games": 14,
-      "wins": 4,
-      "losses": 10,
-      "ties": 0,
-      "win_pct": 28.57,
-      "ppg": 18.71,
-      "papg": 25.29,
-      "point_diff": -92,
-      "margin_per_game": -6.57
-    },
-    {
-      "season": 2026,
-      "team": "ARI",
-      "games": 14,
-      "wins": 4,
-      "losses": 10,
-      "ties": 0,
-      "win_pct": 28.57,
-      "ppg": 18.64,
-      "papg": 30.21,
-      "point_diff": -162,
-      "margin_per_game": -11.57
+      "win_pct": 33.33,
+      "ppg": 23.47,
+      "papg": 26.47,
+      "point_diff": -45,
+      "margin_per_game": -3.0
     },
     {
       "season": 2026,
@@ -2030,6 +2004,19 @@
     },
     {
       "season": 2026,
+      "team": "ATL",
+      "games": 15,
+      "wins": 4,
+      "losses": 11,
+      "ties": 0,
+      "win_pct": 26.67,
+      "ppg": 18.07,
+      "papg": 25.33,
+      "point_diff": -109,
+      "margin_per_game": -7.27
+    },
+    {
+      "season": 2026,
       "team": "PHI",
       "games": 15,
       "wins": 4,
@@ -2043,42 +2030,55 @@
     },
     {
       "season": 2026,
-      "team": "TEN",
-      "games": 14,
-      "wins": 3,
+      "team": "ARI",
+      "games": 15,
+      "wins": 4,
       "losses": 11,
       "ties": 0,
-      "win_pct": 21.43,
-      "ppg": 20.57,
-      "papg": 28.0,
-      "point_diff": -104,
-      "margin_per_game": -7.43
+      "win_pct": 26.67,
+      "ppg": 18.47,
+      "papg": 30.93,
+      "point_diff": -187,
+      "margin_per_game": -12.47
+    },
+    {
+      "season": 2026,
+      "team": "TEN",
+      "games": 15,
+      "wins": 3,
+      "losses": 12,
+      "ties": 0,
+      "win_pct": 20.0,
+      "ppg": 19.87,
+      "papg": 27.2,
+      "point_diff": -110,
+      "margin_per_game": -7.33
     },
     {
       "season": 2026,
       "team": "LAC",
-      "games": 14,
-      "wins": 2,
+      "games": 15,
+      "wins": 3,
       "losses": 12,
       "ties": 0,
-      "win_pct": 14.29,
-      "ppg": 18.0,
-      "papg": 26.43,
-      "point_diff": -118,
-      "margin_per_game": -8.43
+      "win_pct": 20.0,
+      "ppg": 18.27,
+      "papg": 26.0,
+      "point_diff": -116,
+      "margin_per_game": -7.73
     },
     {
       "season": 2026,
       "team": "MIA",
-      "games": 14,
+      "games": 15,
       "wins": 1,
-      "losses": 13,
+      "losses": 14,
       "ties": 0,
-      "win_pct": 7.14,
-      "ppg": 14.93,
-      "papg": 26.5,
-      "point_diff": -162,
-      "margin_per_game": -11.57
+      "win_pct": 6.67,
+      "ppg": 15.27,
+      "papg": 26.2,
+      "point_diff": -164,
+      "margin_per_game": -10.93
     }
   ],
   "one_score": [
@@ -3254,6 +3254,33 @@
     },
     {
       "season": 2026,
+      "team": "CLE",
+      "close_games": 11,
+      "wins": 6,
+      "losses": 5,
+      "ties": 0,
+      "close_win_pct": 54.55
+    },
+    {
+      "season": 2026,
+      "team": "BAL",
+      "close_games": 11,
+      "wins": 4,
+      "losses": 6,
+      "ties": 1,
+      "close_win_pct": 40.91
+    },
+    {
+      "season": 2026,
+      "team": "TEN",
+      "close_games": 10,
+      "wins": 3,
+      "losses": 7,
+      "ties": 0,
+      "close_win_pct": 30.0
+    },
+    {
+      "season": 2026,
       "team": "PHI",
       "close_games": 10,
       "wins": 4,
@@ -3272,12 +3299,12 @@
     },
     {
       "season": 2026,
-      "team": "CLE",
+      "team": "DAL",
       "close_games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 2,
+      "losses": 8,
       "ties": 0,
-      "close_win_pct": 60.0
+      "close_win_pct": 20.0
     },
     {
       "season": 2026,
@@ -3287,24 +3314,6 @@
       "losses": 2,
       "ties": 0,
       "close_win_pct": 80.0
-    },
-    {
-      "season": 2026,
-      "team": "BAL",
-      "close_games": 10,
-      "wins": 3,
-      "losses": 6,
-      "ties": 1,
-      "close_win_pct": 35.0
-    },
-    {
-      "season": 2026,
-      "team": "TEN",
-      "close_games": 9,
-      "wins": 3,
-      "losses": 6,
-      "ties": 0,
-      "close_win_pct": 33.33
     },
     {
       "season": 2026,
@@ -3341,15 +3350,6 @@
       "losses": 1,
       "ties": 0,
       "close_win_pct": 88.89
-    },
-    {
-      "season": 2026,
-      "team": "DAL",
-      "close_games": 9,
-      "wins": 2,
-      "losses": 7,
-      "ties": 0,
-      "close_win_pct": 22.22
     },
     {
       "season": 2026,
@@ -3407,6 +3407,15 @@
     },
     {
       "season": 2026,
+      "team": "LV",
+      "close_games": 8,
+      "wins": 4,
+      "losses": 4,
+      "ties": 0,
+      "close_win_pct": 50.0
+    },
+    {
+      "season": 2026,
       "team": "LA",
       "close_games": 8,
       "wins": 3,
@@ -3425,43 +3434,34 @@
     },
     {
       "season": 2026,
-      "team": "LV",
-      "close_games": 7,
-      "wins": 3,
-      "losses": 4,
-      "ties": 0,
-      "close_win_pct": 42.86
-    },
-    {
-      "season": 2026,
       "team": "MIA",
-      "close_games": 6,
+      "close_games": 7,
       "wins": 1,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "close_win_pct": 16.67
+      "close_win_pct": 14.29
     },
     {
       "season": 2026,
       "team": "LAC",
-      "close_games": 6,
-      "wins": 1,
+      "close_games": 7,
+      "wins": 2,
       "losses": 5,
       "ties": 0,
-      "close_win_pct": 16.67
-    },
-    {
-      "season": 2026,
-      "team": "KC",
-      "close_games": 6,
-      "wins": 3,
-      "losses": 3,
-      "ties": 0,
-      "close_win_pct": 50.0
+      "close_win_pct": 28.57
     },
     {
       "season": 2026,
       "team": "JAX",
+      "close_games": 7,
+      "wins": 4,
+      "losses": 3,
+      "ties": 0,
+      "close_win_pct": 57.14
+    },
+    {
+      "season": 2026,
+      "team": "KC",
       "close_games": 6,
       "wins": 3,
       "losses": 3,
@@ -6817,12 +6817,12 @@
       "season": 2026,
       "team": "ARI",
       "venue": "Away",
-      "games": 7,
+      "games": 8,
       "wins": 3,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "win_pct": 42.86,
-      "margin_per_game": -6.0
+      "win_pct": 37.5,
+      "margin_per_game": -8.38
     },
     {
       "season": 2026,
@@ -6850,12 +6850,12 @@
       "season": 2026,
       "team": "ATL",
       "venue": "Home",
-      "games": 6,
+      "games": 7,
       "wins": 1,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "win_pct": 16.67,
-      "margin_per_game": -11.17
+      "win_pct": 14.29,
+      "margin_per_game": -12.0
     },
     {
       "season": 2026,
@@ -6883,12 +6883,12 @@
       "season": 2026,
       "team": "BAL",
       "venue": "Home",
-      "games": 6,
-      "wins": 1,
+      "games": 7,
+      "wins": 2,
       "losses": 5,
       "ties": 0,
-      "win_pct": 16.67,
-      "margin_per_game": -8.33
+      "win_pct": 28.57,
+      "margin_per_game": -6.71
     },
     {
       "season": 2026,
@@ -6927,12 +6927,12 @@
       "season": 2026,
       "team": "CAR",
       "venue": "Away",
-      "games": 7,
-      "wins": 4,
+      "games": 8,
+      "wins": 5,
       "losses": 3,
       "ties": 0,
-      "win_pct": 57.14,
-      "margin_per_game": 5.57
+      "win_pct": 62.5,
+      "margin_per_game": 6.13
     },
     {
       "season": 2026,
@@ -7004,12 +7004,12 @@
       "season": 2026,
       "team": "CLE",
       "venue": "Away",
-      "games": 7,
+      "games": 8,
       "wins": 2,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "win_pct": 28.57,
-      "margin_per_game": -7.43
+      "win_pct": 25.0,
+      "margin_per_game": -6.88
     },
     {
       "season": 2026,
@@ -7037,12 +7037,12 @@
       "season": 2026,
       "team": "DAL",
       "venue": "Home",
-      "games": 6,
+      "games": 7,
       "wins": 2,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "win_pct": 33.33,
-      "margin_per_game": 3.33
+      "win_pct": 28.57,
+      "margin_per_game": 2.0
     },
     {
       "season": 2026,
@@ -7202,12 +7202,12 @@
       "season": 2026,
       "team": "JAX",
       "venue": "Away",
-      "games": 7,
-      "wins": 4,
+      "games": 8,
+      "wins": 5,
       "losses": 3,
       "ties": 0,
-      "win_pct": 57.14,
-      "margin_per_game": 3.0
+      "win_pct": 62.5,
+      "margin_per_game": 3.38
     },
     {
       "season": 2026,
@@ -7246,12 +7246,12 @@
       "season": 2026,
       "team": "KC",
       "venue": "Home",
-      "games": 6,
-      "wins": 5,
+      "games": 7,
+      "wins": 6,
       "losses": 1,
       "ties": 0,
-      "win_pct": 83.33,
-      "margin_per_game": 14.5
+      "win_pct": 85.71,
+      "margin_per_game": 14.0
     },
     {
       "season": 2026,
@@ -7290,12 +7290,12 @@
       "season": 2026,
       "team": "LAC",
       "venue": "Away",
-      "games": 7,
-      "wins": 2,
+      "games": 8,
+      "wins": 3,
       "losses": 5,
       "ties": 0,
-      "win_pct": 28.57,
-      "margin_per_game": -4.0
+      "win_pct": 37.5,
+      "margin_per_game": -3.25
     },
     {
       "season": 2026,
@@ -7323,12 +7323,12 @@
       "season": 2026,
       "team": "LV",
       "venue": "Home",
-      "games": 7,
-      "wins": 1,
+      "games": 8,
+      "wins": 2,
       "losses": 6,
       "ties": 0,
-      "win_pct": 14.29,
-      "margin_per_game": -5.43
+      "win_pct": 25.0,
+      "margin_per_game": -4.0
     },
     {
       "season": 2026,
@@ -7345,12 +7345,12 @@
       "season": 2026,
       "team": "MIA",
       "venue": "Home",
-      "games": 6,
+      "games": 7,
       "wins": 0,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
       "win_pct": 0.0,
-      "margin_per_game": -8.83
+      "margin_per_game": -7.86
     },
     {
       "season": 2026,
@@ -7389,12 +7389,12 @@
       "season": 2026,
       "team": "NE",
       "venue": "Away",
-      "games": 7,
+      "games": 8,
       "wins": 4,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "win_pct": 57.14,
-      "margin_per_game": -0.29
+      "win_pct": 50.0,
+      "margin_per_game": -4.5
     },
     {
       "season": 2026,
@@ -7433,12 +7433,12 @@
       "season": 2026,
       "team": "NO",
       "venue": "Home",
-      "games": 6,
-      "wins": 1,
+      "games": 7,
+      "wins": 2,
       "losses": 5,
       "ties": 0,
-      "win_pct": 16.67,
-      "margin_per_game": -9.0
+      "win_pct": 28.57,
+      "margin_per_game": -4.14
     },
     {
       "season": 2026,
@@ -7488,12 +7488,12 @@
       "season": 2026,
       "team": "NYJ",
       "venue": "Home",
-      "games": 6,
-      "wins": 1,
+      "games": 7,
+      "wins": 2,
       "losses": 5,
       "ties": 0,
-      "win_pct": 16.67,
-      "margin_per_game": -4.5
+      "win_pct": 28.57,
+      "margin_per_game": 1.0
     },
     {
       "season": 2026,
@@ -7543,12 +7543,12 @@
       "season": 2026,
       "team": "PIT",
       "venue": "Home",
-      "games": 7,
+      "games": 8,
       "wins": 6,
-      "losses": 0,
+      "losses": 1,
       "ties": 1,
-      "win_pct": 92.86,
-      "margin_per_game": 9.71
+      "win_pct": 81.25,
+      "margin_per_game": 7.25
     },
     {
       "season": 2026,
@@ -7587,12 +7587,12 @@
       "season": 2026,
       "team": "SF",
       "venue": "Away",
-      "games": 5,
+      "games": 6,
       "wins": 4,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
-      "win_pct": 80.0,
-      "margin_per_game": 4.0
+      "win_pct": 66.67,
+      "margin_per_game": 1.5
     },
     {
       "season": 2026,
@@ -7620,12 +7620,12 @@
       "season": 2026,
       "team": "TB",
       "venue": "Away",
-      "games": 6,
-      "wins": 3,
+      "games": 7,
+      "wins": 4,
       "losses": 3,
       "ties": 0,
-      "win_pct": 50.0,
-      "margin_per_game": 3.33
+      "win_pct": 57.14,
+      "margin_per_game": 5.29
     },
     {
       "season": 2026,
@@ -7642,12 +7642,12 @@
       "season": 2026,
       "team": "TEN",
       "venue": "Away",
-      "games": 7,
+      "games": 8,
       "wins": 1,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "win_pct": 14.29,
-      "margin_per_game": -8.14
+      "win_pct": 12.5,
+      "margin_per_game": -7.88
     },
     {
       "season": 2026,
@@ -27389,6 +27389,15 @@
     },
     {
       "season": 2026,
+      "team": "ARI",
+      "week": 16,
+      "opponent": "NO",
+      "result": "L",
+      "margin": -25,
+      "running_diff": -187
+    },
+    {
+      "season": 2026,
       "team": "ATL",
       "week": 1,
       "opponent": "PIT",
@@ -27515,6 +27524,15 @@
     },
     {
       "season": 2026,
+      "team": "ATL",
+      "week": 16,
+      "opponent": "TB",
+      "result": "L",
+      "margin": -17,
+      "running_diff": -109
+    },
+    {
+      "season": 2026,
       "team": "BAL",
       "week": 1,
       "opponent": "IND",
@@ -27638,6 +27656,15 @@
       "result": "T",
       "margin": 0,
       "running_diff": -56
+    },
+    {
+      "season": 2026,
+      "team": "BAL",
+      "week": 16,
+      "opponent": "CLE",
+      "result": "W",
+      "margin": 3,
+      "running_diff": -53
     },
     {
       "season": 2026,
@@ -27899,6 +27926,15 @@
       "result": "W",
       "margin": 25,
       "running_diff": 32
+    },
+    {
+      "season": 2026,
+      "team": "CAR",
+      "week": 16,
+      "opponent": "PIT",
+      "result": "W",
+      "margin": 10,
+      "running_diff": 42
     },
     {
       "season": 2026,
@@ -28298,6 +28334,15 @@
     },
     {
       "season": 2026,
+      "team": "CLE",
+      "week": 16,
+      "opponent": "BAL",
+      "result": "L",
+      "margin": -3,
+      "running_diff": -15
+    },
+    {
+      "season": 2026,
       "team": "DAL",
       "week": 1,
       "opponent": "NYG",
@@ -28421,6 +28466,15 @@
       "result": "L",
       "margin": -7,
       "running_diff": -9
+    },
+    {
+      "season": 2026,
+      "team": "DAL",
+      "week": 16,
+      "opponent": "JAX",
+      "result": "L",
+      "margin": -6,
+      "running_diff": -15
     },
     {
       "season": 2026,
@@ -29216,6 +29270,15 @@
     },
     {
       "season": 2026,
+      "team": "JAX",
+      "week": 16,
+      "opponent": "DAL",
+      "result": "W",
+      "margin": 6,
+      "running_diff": 149
+    },
+    {
+      "season": 2026,
       "team": "KC",
       "week": 1,
       "opponent": "DEN",
@@ -29339,6 +29402,15 @@
       "result": "L",
       "margin": -3,
       "running_diff": 99
+    },
+    {
+      "season": 2026,
+      "team": "KC",
+      "week": 16,
+      "opponent": "SF",
+      "result": "W",
+      "margin": 11,
+      "running_diff": 110
     },
     {
       "season": 2026,
@@ -29603,6 +29675,15 @@
     },
     {
       "season": 2026,
+      "team": "LAC",
+      "week": 16,
+      "opponent": "MIA",
+      "result": "W",
+      "margin": 2,
+      "running_diff": -116
+    },
+    {
+      "season": 2026,
       "team": "LV",
       "week": 1,
       "opponent": "MIA",
@@ -29729,6 +29810,15 @@
     },
     {
       "season": 2026,
+      "team": "LV",
+      "week": 16,
+      "opponent": "TEN",
+      "result": "W",
+      "margin": 6,
+      "running_diff": -67
+    },
+    {
+      "season": 2026,
       "team": "MIA",
       "week": 1,
       "opponent": "LV",
@@ -29852,6 +29942,15 @@
       "result": "L",
       "margin": -21,
       "running_diff": -162
+    },
+    {
+      "season": 2026,
+      "team": "MIA",
+      "week": 16,
+      "opponent": "LAC",
+      "result": "L",
+      "margin": -2,
+      "running_diff": -164
     },
     {
       "season": 2026,
@@ -30116,6 +30215,15 @@
     },
     {
       "season": 2026,
+      "team": "NE",
+      "week": 16,
+      "opponent": "NYJ",
+      "result": "L",
+      "margin": -34,
+      "running_diff": -26
+    },
+    {
+      "season": 2026,
       "team": "NO",
       "week": 1,
       "opponent": "DET",
@@ -30239,6 +30347,15 @@
       "result": "W",
       "margin": 12,
       "running_diff": -70
+    },
+    {
+      "season": 2026,
+      "team": "NO",
+      "week": 16,
+      "opponent": "ARI",
+      "result": "W",
+      "margin": 25,
+      "running_diff": -45
     },
     {
       "season": 2026,
@@ -30491,6 +30608,15 @@
       "result": "W",
       "margin": 21,
       "running_diff": -27
+    },
+    {
+      "season": 2026,
+      "team": "NYJ",
+      "week": 16,
+      "opponent": "NE",
+      "result": "W",
+      "margin": 34,
+      "running_diff": 7
     },
     {
       "season": 2026,
@@ -30755,6 +30881,15 @@
     },
     {
       "season": 2026,
+      "team": "PIT",
+      "week": 16,
+      "opponent": "CAR",
+      "result": "L",
+      "margin": -10,
+      "running_diff": 10
+    },
+    {
+      "season": 2026,
       "team": "SEA",
       "week": 1,
       "opponent": "NE",
@@ -31016,6 +31151,15 @@
     },
     {
       "season": 2026,
+      "team": "SF",
+      "week": 16,
+      "opponent": "KC",
+      "result": "L",
+      "margin": -11,
+      "running_diff": 137
+    },
+    {
+      "season": 2026,
       "team": "TB",
       "week": 1,
       "opponent": "CIN",
@@ -31142,6 +31286,15 @@
     },
     {
       "season": 2026,
+      "team": "TB",
+      "week": 16,
+      "opponent": "ATL",
+      "result": "W",
+      "margin": 17,
+      "running_diff": 10
+    },
+    {
+      "season": 2026,
       "team": "TEN",
       "week": 1,
       "opponent": "NYJ",
@@ -31265,6 +31418,15 @@
       "result": "W",
       "margin": 6,
       "running_diff": -104
+    },
+    {
+      "season": 2026,
+      "team": "TEN",
+      "week": 16,
+      "opponent": "LV",
+      "result": "L",
+      "margin": -6,
+      "running_diff": -110
     },
     {
       "season": 2026,
@@ -32046,162 +32208,162 @@
     {
       "season": 2026,
       "team": "MIA",
-      "avg_opponent_win_pct": 60.95
+      "avg_opponent_win_pct": 58.57
     },
     {
       "season": 2026,
       "team": "ATL",
-      "avg_opponent_win_pct": 58.84
+      "avg_opponent_win_pct": 57.9
     },
     {
       "season": 2026,
       "team": "NE",
-      "avg_opponent_win_pct": 57.7
-    },
-    {
-      "season": 2026,
-      "team": "ARI",
-      "avg_opponent_win_pct": 55.15
-    },
-    {
-      "season": 2026,
-      "team": "NO",
-      "avg_opponent_win_pct": 55.02
+      "avg_opponent_win_pct": 57.46
     },
     {
       "season": 2026,
       "team": "MIN",
-      "avg_opponent_win_pct": 54.29
+      "avg_opponent_win_pct": 54.25
     },
     {
       "season": 2026,
-      "team": "LA",
-      "avg_opponent_win_pct": 54.02
+      "team": "ARI",
+      "avg_opponent_win_pct": 53.95
+    },
+    {
+      "season": 2026,
+      "team": "NO",
+      "avg_opponent_win_pct": 53.73
     },
     {
       "season": 2026,
       "team": "GB",
-      "avg_opponent_win_pct": 53.17
+      "avg_opponent_win_pct": 53.68
     },
     {
       "season": 2026,
-      "team": "SEA",
-      "avg_opponent_win_pct": 52.94
-    },
-    {
-      "season": 2026,
-      "team": "LAC",
-      "avg_opponent_win_pct": 52.7
-    },
-    {
-      "season": 2026,
-      "team": "LV",
-      "avg_opponent_win_pct": 51.77
+      "team": "LA",
+      "avg_opponent_win_pct": 53.6
     },
     {
       "season": 2026,
       "team": "DEN",
-      "avg_opponent_win_pct": 51.63
+      "avg_opponent_win_pct": 52.67
     },
     {
       "season": 2026,
-      "team": "TB",
-      "avg_opponent_win_pct": 51.19
+      "team": "SEA",
+      "avg_opponent_win_pct": 52.27
     },
     {
       "season": 2026,
       "team": "CHI",
-      "avg_opponent_win_pct": 50.22
-    },
-    {
-      "season": 2026,
-      "team": "BUF",
-      "avg_opponent_win_pct": 49.92
+      "avg_opponent_win_pct": 51.02
     },
     {
       "season": 2026,
       "team": "CAR",
-      "avg_opponent_win_pct": 49.4
+      "avg_opponent_win_pct": 51.02
     },
     {
       "season": 2026,
-      "team": "PHI",
-      "avg_opponent_win_pct": 49.21
+      "team": "BUF",
+      "avg_opponent_win_pct": 50.79
     },
     {
       "season": 2026,
-      "team": "TEN",
-      "avg_opponent_win_pct": 48.54
+      "team": "LAC",
+      "avg_opponent_win_pct": 50.44
     },
     {
       "season": 2026,
-      "team": "PIT",
-      "avg_opponent_win_pct": 47.7
+      "team": "LV",
+      "avg_opponent_win_pct": 50.22
     },
     {
       "season": 2026,
-      "team": "NYJ",
-      "avg_opponent_win_pct": 47.48
-    },
-    {
-      "season": 2026,
-      "team": "JAX",
-      "avg_opponent_win_pct": 47.43
-    },
-    {
-      "season": 2026,
-      "team": "HOU",
-      "avg_opponent_win_pct": 47.22
-    },
-    {
-      "season": 2026,
-      "team": "WAS",
-      "avg_opponent_win_pct": 46.79
+      "team": "TB",
+      "avg_opponent_win_pct": 50.13
     },
     {
       "season": 2026,
       "team": "KC",
-      "avg_opponent_win_pct": 46.7
+      "avg_opponent_win_pct": 49.78
     },
     {
       "season": 2026,
-      "team": "DET",
-      "avg_opponent_win_pct": 46.67
+      "team": "PHI",
+      "avg_opponent_win_pct": 48.71
     },
     {
       "season": 2026,
-      "team": "NYG",
-      "avg_opponent_win_pct": 46.36
+      "team": "PIT",
+      "avg_opponent_win_pct": 48.67
+    },
+    {
+      "season": 2026,
+      "team": "TEN",
+      "avg_opponent_win_pct": 48.4
+    },
+    {
+      "season": 2026,
+      "team": "NYJ",
+      "avg_opponent_win_pct": 47.9
     },
     {
       "season": 2026,
       "team": "SF",
-      "avg_opponent_win_pct": 45.77
+      "avg_opponent_win_pct": 47.38
     },
     {
       "season": 2026,
-      "team": "CLE",
-      "avg_opponent_win_pct": 45.37
+      "team": "HOU",
+      "avg_opponent_win_pct": 47.38
+    },
+    {
+      "season": 2026,
+      "team": "DET",
+      "avg_opponent_win_pct": 47.14
     },
     {
       "season": 2026,
       "team": "BAL",
-      "avg_opponent_win_pct": 45.05
+      "avg_opponent_win_pct": 46.0
     },
     {
       "season": 2026,
-      "team": "IND",
-      "avg_opponent_win_pct": 44.33
+      "team": "WAS",
+      "avg_opponent_win_pct": 45.87
+    },
+    {
+      "season": 2026,
+      "team": "JAX",
+      "avg_opponent_win_pct": 45.83
     },
     {
       "season": 2026,
       "team": "DAL",
-      "avg_opponent_win_pct": 43.91
+      "avg_opponent_win_pct": 45.83
+    },
+    {
+      "season": 2026,
+      "team": "CLE",
+      "avg_opponent_win_pct": 45.83
+    },
+    {
+      "season": 2026,
+      "team": "NYG",
+      "avg_opponent_win_pct": 45.71
+    },
+    {
+      "season": 2026,
+      "team": "IND",
+      "avg_opponent_win_pct": 44.27
     },
     {
       "season": 2026,
       "team": "CIN",
-      "avg_opponent_win_pct": 42.78
+      "avg_opponent_win_pct": 43.11
     }
   ],
   "league_home": [
@@ -32235,10 +32397,10 @@
     },
     {
       "season": 2026,
-      "games": 221,
-      "avg_total_points": 46.08,
-      "home_win_pct": 52.04,
-      "home_margin": 0.99
+      "games": 230,
+      "avg_total_points": 45.76,
+      "home_win_pct": 52.17,
+      "home_margin": 1.14
     }
   ],
   "fantasy_leaders": [
@@ -32273,6 +32435,16 @@
       "ppr_per_game": 23.61
     },
     {
+      "player_id": "00-0036555",
+      "player": "Chuba Hubbard",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 301.2,
+      "half_ppr_total": 324.2,
+      "ppr_total": 347.2,
+      "ppr_per_game": 23.15
+    },
+    {
       "player_id": "00-0036442",
       "player": "Joe Burrow",
       "position": "QB",
@@ -32283,24 +32455,34 @@
       "ppr_per_game": 22.26
     },
     {
-      "player_id": "00-0036555",
-      "player": "Chuba Hubbard",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 285.5,
-      "half_ppr_total": 307.5,
-      "ppr_total": 329.5,
-      "ppr_per_game": 23.54
-    },
-    {
       "player_id": "00-0033280",
       "player": "Christian McCaffrey",
       "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 250.9,
-      "half_ppr_total": 281.9,
-      "ppr_total": 312.9,
-      "ppr_per_game": 22.35
+      "recorded_games": 15,
+      "standard_total": 255.6,
+      "half_ppr_total": 289.1,
+      "ppr_total": 322.6,
+      "ppr_per_game": 21.51
+    },
+    {
+      "player_id": "00-0033077",
+      "player": "Dak Prescott",
+      "position": "QB",
+      "recorded_games": 15,
+      "standard_total": 319.04,
+      "half_ppr_total": 319.04,
+      "ppr_total": 319.04,
+      "ppr_per_game": 21.27
+    },
+    {
+      "player_id": "00-0036358",
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 202.8,
+      "half_ppr_total": 255.8,
+      "ppr_total": 308.8,
+      "ppr_per_game": 20.59
     },
     {
       "player_id": "00-0036264",
@@ -32313,34 +32495,14 @@
       "ppr_per_game": 20.0
     },
     {
-      "player_id": "00-0033077",
-      "player": "Dak Prescott",
-      "position": "QB",
-      "recorded_games": 14,
-      "standard_total": 299.16,
-      "half_ppr_total": 299.16,
-      "ppr_total": 299.16,
-      "ppr_per_game": 21.37
-    },
-    {
-      "player_id": "00-0036358",
-      "player": "CeeDee Lamb",
-      "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 195.6,
-      "half_ppr_total": 246.6,
-      "ppr_total": 297.6,
-      "ppr_per_game": 21.26
-    },
-    {
       "player_id": "00-0037834",
       "player": "Brock Purdy",
       "position": "QB",
-      "recorded_games": 13,
-      "standard_total": 296.54,
-      "half_ppr_total": 296.54,
-      "ppr_total": 296.54,
-      "ppr_per_game": 22.81
+      "recorded_games": 14,
+      "standard_total": 299.18,
+      "half_ppr_total": 299.18,
+      "ppr_total": 299.18,
+      "ppr_per_game": 21.37
     },
     {
       "player_id": "00-0036900",
@@ -32351,6 +32513,16 @@
       "half_ppr_total": 238.2,
       "ppr_total": 289.7,
       "ppr_per_game": 19.31
+    },
+    {
+      "player_id": "00-0039150",
+      "player": "Bryce Young",
+      "position": "QB",
+      "recorded_games": 15,
+      "standard_total": 282.96,
+      "half_ppr_total": 282.96,
+      "ppr_total": 282.96,
+      "ppr_per_game": 18.86
     },
     {
       "player_id": "00-0039163",
@@ -32373,14 +32545,14 @@
       "ppr_per_game": 18.19
     },
     {
-      "player_id": "00-0039150",
-      "player": "Bryce Young",
-      "position": "QB",
-      "recorded_games": 14,
-      "standard_total": 269.68,
-      "half_ppr_total": 269.68,
-      "ppr_total": 269.68,
-      "ppr_per_game": 19.26
+      "player_id": "00-0038134",
+      "player": "Kenneth Walker III",
+      "position": "RB",
+      "recorded_games": 12,
+      "standard_total": 231.8,
+      "half_ppr_total": 249.8,
+      "ppr_total": 267.8,
+      "ppr_per_game": 22.32
     },
     {
       "player_id": "00-0038542",
@@ -32423,6 +32595,26 @@
       "ppr_per_game": 16.42
     },
     {
+      "player_id": "00-0040124",
+      "player": "Tetairoa McMillan",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 174.1,
+      "half_ppr_total": 217.1,
+      "ppr_total": 260.1,
+      "ppr_per_game": 17.34
+    },
+    {
+      "player_id": "00-0033873",
+      "player": "Patrick Mahomes",
+      "position": "QB",
+      "recorded_games": 15,
+      "standard_total": 256.94,
+      "half_ppr_total": 256.94,
+      "ppr_total": 256.94,
+      "ppr_per_game": 17.13
+    },
+    {
       "player_id": "00-0040667",
       "player": "Matthew Golden",
       "position": "WR",
@@ -32433,12 +32625,32 @@
       "ppr_per_game": 17.11
     },
     {
+      "player_id": "00-0037239",
+      "player": "Chris Olave",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 163.3,
+      "half_ppr_total": 207.8,
+      "ppr_total": 252.3,
+      "ppr_per_game": 16.82
+    },
+    {
       "player_id": "00-0036223",
       "player": "Jonathan Taylor",
       "position": "RB",
       "recorded_games": 15,
       "standard_total": 207.1,
       "half_ppr_total": 229.6,
+      "ppr_total": 252.1,
+      "ppr_per_game": 16.81
+    },
+    {
+      "player_id": "00-0040122",
+      "player": "Ashton Jeanty",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 184.1,
+      "half_ppr_total": 218.1,
       "ppr_total": 252.1,
       "ppr_per_game": 16.81
     },
@@ -32453,34 +32665,34 @@
       "ppr_per_game": 17.98
     },
     {
-      "player_id": "00-0038134",
-      "player": "Kenneth Walker III",
-      "position": "RB",
-      "recorded_games": 11,
-      "standard_total": 217.7,
-      "half_ppr_total": 234.2,
-      "ppr_total": 250.7,
-      "ppr_per_game": 22.79
-    },
-    {
-      "player_id": "00-0033873",
-      "player": "Patrick Mahomes",
-      "position": "QB",
-      "recorded_games": 14,
-      "standard_total": 243.1,
-      "half_ppr_total": 243.1,
-      "ppr_total": 243.1,
-      "ppr_per_game": 17.36
-    },
-    {
       "player_id": "00-0036997",
       "player": "Javonte Williams",
       "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 206.1,
-      "half_ppr_total": 224.1,
-      "ppr_total": 242.1,
-      "ppr_per_game": 17.29
+      "recorded_games": 15,
+      "standard_total": 211.0,
+      "half_ppr_total": 229.5,
+      "ppr_total": 248.0,
+      "ppr_per_game": 16.53
+    },
+    {
+      "player_id": "00-0040676",
+      "player": "Cam Ward",
+      "position": "QB",
+      "recorded_games": 15,
+      "standard_total": 241.2,
+      "half_ppr_total": 241.2,
+      "ppr_total": 241.2,
+      "ppr_per_game": 16.08
+    },
+    {
+      "player_id": "00-0035261",
+      "player": "Tony Pollard",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 200.4,
+      "half_ppr_total": 220.4,
+      "ppr_total": 240.4,
+      "ppr_per_game": 16.03
     },
     {
       "player_id": "00-0039361",
@@ -32493,16 +32705,6 @@
       "ppr_per_game": 18.34
     },
     {
-      "player_id": "00-0040124",
-      "player": "Tetairoa McMillan",
-      "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 162.4,
-      "half_ppr_total": 200.4,
-      "ppr_total": 238.4,
-      "ppr_per_game": 17.03
-    },
-    {
       "player_id": "00-0036275",
       "player": "D'Andre Swift",
       "position": "RB",
@@ -32513,34 +32715,34 @@
       "ppr_per_game": 16.92
     },
     {
-      "player_id": "00-0037239",
-      "player": "Chris Olave",
-      "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 149.4,
-      "half_ppr_total": 192.4,
-      "ppr_total": 235.4,
-      "ppr_per_game": 16.81
-    },
-    {
-      "player_id": "00-0040676",
-      "player": "Cam Ward",
-      "position": "QB",
-      "recorded_games": 14,
-      "standard_total": 232.7,
-      "half_ppr_total": 232.7,
-      "ppr_total": 232.7,
-      "ppr_per_game": 16.62
-    },
-    {
       "player_id": "00-0037744",
       "player": "Trey McBride",
       "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 131.7,
+      "half_ppr_total": 183.7,
+      "ppr_total": 235.7,
+      "ppr_per_game": 15.71
+    },
+    {
+      "player_id": "00-0036971",
+      "player": "Trevor Lawrence",
+      "position": "QB",
       "recorded_games": 14,
-      "standard_total": 129.5,
-      "half_ppr_total": 180.5,
-      "ppr_total": 231.5,
-      "ppr_per_game": 16.54
+      "standard_total": 234.52,
+      "half_ppr_total": 234.52,
+      "ppr_total": 234.52,
+      "ppr_per_game": 16.75
+    },
+    {
+      "player_id": "00-0037247",
+      "player": "George Pickens",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 153.9,
+      "half_ppr_total": 193.9,
+      "ppr_total": 233.9,
+      "ppr_per_game": 16.71
     },
     {
       "player_id": "00-0036322",
@@ -32563,16 +32765,6 @@
       "ppr_per_game": 19.0
     },
     {
-      "player_id": "00-0040122",
-      "player": "Ashton Jeanty",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 164.4,
-      "half_ppr_total": 195.4,
-      "ppr_total": 226.4,
-      "ppr_per_game": 16.17
-    },
-    {
       "player_id": "00-0039732",
       "player": "Bo Nix",
       "position": "QB",
@@ -32581,16 +32773,6 @@
       "half_ppr_total": 222.82,
       "ppr_total": 222.82,
       "ppr_per_game": 14.85
-    },
-    {
-      "player_id": "00-0036971",
-      "player": "Trevor Lawrence",
-      "position": "QB",
-      "recorded_games": 13,
-      "standard_total": 220.88,
-      "half_ppr_total": 220.88,
-      "ppr_total": 220.88,
-      "ppr_per_game": 16.99
     },
     {
       "player_id": "00-0036410",
@@ -32603,24 +32785,24 @@
       "ppr_per_game": 16.94
     },
     {
-      "player_id": "00-0035261",
-      "player": "Tony Pollard",
-      "position": "RB",
+      "player_id": "00-0039064",
+      "player": "Zay Flowers",
+      "position": "WR",
       "recorded_games": 14,
-      "standard_total": 184.9,
-      "half_ppr_total": 202.4,
-      "ppr_total": 219.9,
-      "ppr_per_game": 15.71
+      "standard_total": 140.4,
+      "half_ppr_total": 178.9,
+      "ppr_total": 217.4,
+      "ppr_per_game": 15.53
     },
     {
       "player_id": "00-0032764",
       "player": "Derrick Henry",
       "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 186.98,
-      "half_ppr_total": 199.48,
-      "ppr_total": 211.98,
-      "ppr_per_game": 15.14
+      "recorded_games": 15,
+      "standard_total": 187.38,
+      "half_ppr_total": 199.88,
+      "ppr_total": 212.38,
+      "ppr_per_game": 14.16
     },
     {
       "player_id": "00-0037840",
@@ -32663,14 +32845,14 @@
       "ppr_per_game": 14.79
     },
     {
-      "player_id": "00-0039064",
-      "player": "Zay Flowers",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 134.5,
-      "half_ppr_total": 170.5,
-      "ppr_total": 206.5,
-      "ppr_per_game": 15.88
+      "player_id": "00-0036875",
+      "player": "Rhamondre Stevenson",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 158.1,
+      "half_ppr_total": 181.6,
+      "ppr_total": 205.1,
+      "ppr_per_game": 13.67
     },
     {
       "player_id": "00-0037238",
@@ -32683,14 +32865,14 @@
       "ppr_per_game": 14.62
     },
     {
-      "player_id": "00-0037247",
-      "player": "George Pickens",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 132.6,
-      "half_ppr_total": 167.6,
-      "ppr_total": 202.6,
-      "ppr_per_game": 15.58
+      "player_id": "00-0033288",
+      "player": "George Kittle",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 142.9,
+      "half_ppr_total": 173.4,
+      "ppr_total": 203.9,
+      "ppr_per_game": 13.59
     },
     {
       "player_id": "00-0039910",
@@ -32703,6 +32885,26 @@
       "ppr_per_game": 15.57
     },
     {
+      "player_id": "00-0030565",
+      "player": "Geno Smith",
+      "position": "QB",
+      "recorded_games": 15,
+      "standard_total": 200.58,
+      "half_ppr_total": 200.58,
+      "ppr_total": 200.58,
+      "ppr_per_game": 13.37
+    },
+    {
+      "player_id": "00-0037740",
+      "player": "Garrett Wilson",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 127.5,
+      "half_ppr_total": 164.0,
+      "ppr_total": 200.5,
+      "ppr_per_game": 14.32
+    },
+    {
       "player_id": "00-0026498",
       "player": "Matthew Stafford",
       "position": "QB",
@@ -32713,24 +32915,24 @@
       "ppr_per_game": 13.34
     },
     {
-      "player_id": "00-0033288",
-      "player": "George Kittle",
-      "position": "TE",
+      "player_id": "00-0036355",
+      "player": "Justin Herbert",
+      "position": "QB",
       "recorded_games": 14,
-      "standard_total": 140.2,
-      "half_ppr_total": 169.7,
-      "ppr_total": 199.2,
+      "standard_total": 199.24,
+      "half_ppr_total": 199.24,
+      "ppr_total": 199.24,
       "ppr_per_game": 14.23
     },
     {
-      "player_id": "00-0036875",
-      "player": "Rhamondre Stevenson",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 153.7,
-      "half_ppr_total": 175.2,
-      "ppr_total": 196.7,
-      "ppr_per_game": 14.05
+      "player_id": "00-0039338",
+      "player": "Brock Bowers",
+      "position": "TE",
+      "recorded_games": 11,
+      "standard_total": 126.3,
+      "half_ppr_total": 161.8,
+      "ppr_total": 197.3,
+      "ppr_per_game": 17.94
     },
     {
       "player_id": "00-0037240",
@@ -32753,14 +32955,14 @@
       "ppr_per_game": 13.07
     },
     {
-      "player_id": "00-0030565",
-      "player": "Geno Smith",
-      "position": "QB",
-      "recorded_games": 14,
-      "standard_total": 195.18,
-      "half_ppr_total": 195.18,
-      "ppr_total": 195.18,
-      "ppr_per_game": 13.94
+      "player_id": "00-0040719",
+      "player": "Bhayshul Tuten",
+      "position": "RB",
+      "recorded_games": 13,
+      "standard_total": 173.1,
+      "half_ppr_total": 184.1,
+      "ppr_total": 195.1,
+      "ppr_per_game": 15.01
     },
     {
       "player_id": "00-0037261",
@@ -32773,6 +32975,36 @@
       "ppr_per_game": 12.99
     },
     {
+      "player_id": "00-0030506",
+      "player": "Travis Kelce",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 127.4,
+      "half_ppr_total": 160.4,
+      "ppr_total": 193.4,
+      "ppr_per_game": 12.89
+    },
+    {
+      "player_id": "00-0037228",
+      "player": "Jaylen Warren",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 148.5,
+      "half_ppr_total": 169.5,
+      "ppr_total": 190.5,
+      "ppr_per_game": 12.7
+    },
+    {
+      "player_id": "00-0033119",
+      "player": "Jacoby Brissett",
+      "position": "QB",
+      "recorded_games": 14,
+      "standard_total": 188.98,
+      "half_ppr_total": 189.48,
+      "ppr_total": 189.98,
+      "ppr_per_game": 13.57
+    },
+    {
       "player_id": "00-0039919",
       "player": "Rome Odunze",
       "position": "WR",
@@ -32783,14 +33015,14 @@
       "ppr_per_game": 12.6
     },
     {
-      "player_id": "00-0037228",
-      "player": "Jaylen Warren",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 145.4,
-      "half_ppr_total": 165.9,
-      "ppr_total": 186.4,
-      "ppr_per_game": 13.31
+      "player_id": "00-0040663",
+      "player": "Harold Fannin Jr.",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 113.2,
+      "half_ppr_total": 149.7,
+      "ppr_total": 186.2,
+      "ppr_per_game": 12.41
     },
     {
       "player_id": "00-0038597",
@@ -32801,16 +33033,6 @@
       "half_ppr_total": 153.2,
       "ppr_total": 184.7,
       "ppr_per_game": 13.19
-    },
-    {
-      "player_id": "00-0040719",
-      "player": "Bhayshul Tuten",
-      "position": "RB",
-      "recorded_games": 12,
-      "standard_total": 161.6,
-      "half_ppr_total": 172.6,
-      "ppr_total": 183.6,
-      "ppr_per_game": 15.3
     },
     {
       "player_id": "00-0040743",
@@ -32833,16 +33055,6 @@
       "ppr_per_game": 18.22
     },
     {
-      "player_id": "00-0030506",
-      "player": "Travis Kelce",
-      "position": "TE",
-      "recorded_games": 14,
-      "standard_total": 121.4,
-      "half_ppr_total": 151.4,
-      "ppr_total": 181.4,
-      "ppr_per_game": 12.96
-    },
-    {
       "player_id": "00-0036554",
       "player": "Nico Collins",
       "position": "WR",
@@ -32853,34 +33065,14 @@
       "ppr_per_game": 13.83
     },
     {
-      "player_id": "00-0036355",
-      "player": "Justin Herbert",
-      "position": "QB",
-      "recorded_games": 13,
-      "standard_total": 179.32,
-      "half_ppr_total": 179.32,
-      "ppr_total": 179.32,
-      "ppr_per_game": 13.79
-    },
-    {
-      "player_id": "00-0039338",
-      "player": "Brock Bowers",
-      "position": "TE",
-      "recorded_games": 10,
-      "standard_total": 116.3,
-      "half_ppr_total": 147.3,
-      "ppr_total": 178.3,
-      "ppr_per_game": 17.83
-    },
-    {
-      "player_id": "00-0033119",
-      "player": "Jacoby Brissett",
-      "position": "QB",
-      "recorded_games": 13,
-      "standard_total": 177.0,
-      "half_ppr_total": 177.5,
-      "ppr_total": 178.0,
-      "ppr_per_game": 13.69
+      "player_id": "00-0039794",
+      "player": "Braelon Allen",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 150.3,
+      "half_ppr_total": 163.8,
+      "ppr_total": 177.3,
+      "ppr_per_game": 11.82
     },
     {
       "player_id": "00-0034827",
@@ -32891,26 +33083,6 @@
       "half_ppr_total": 149.8,
       "ppr_total": 176.3,
       "ppr_per_game": 13.56
-    },
-    {
-      "player_id": "00-0040663",
-      "player": "Harold Fannin Jr.",
-      "position": "TE",
-      "recorded_games": 14,
-      "standard_total": 107.3,
-      "half_ppr_total": 141.3,
-      "ppr_total": 175.3,
-      "ppr_per_game": 12.52
-    },
-    {
-      "player_id": "00-0037740",
-      "player": "Garrett Wilson",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 108.9,
-      "half_ppr_total": 141.9,
-      "ppr_total": 174.9,
-      "ppr_per_game": 13.45
     },
     {
       "player_id": "00-0039075",
@@ -32963,6 +33135,16 @@
       "ppr_per_game": 15.15
     },
     {
+      "player_id": "00-0038606",
+      "player": "Parker Washington",
+      "position": "WR",
+      "recorded_games": 12,
+      "standard_total": 115.8,
+      "half_ppr_total": 140.8,
+      "ppr_total": 165.8,
+      "ppr_per_game": 13.82
+    },
+    {
       "player_id": "00-0036912",
       "player": "DeVonta Smith",
       "position": "WR",
@@ -32973,14 +33155,24 @@
       "ppr_per_game": 16.44
     },
     {
-      "player_id": "00-0038606",
-      "player": "Parker Washington",
+      "player_id": "00-0039491",
+      "player": "Jalen Coker",
       "position": "WR",
-      "recorded_games": 11,
-      "standard_total": 115.4,
-      "half_ppr_total": 139.9,
-      "ppr_total": 164.4,
-      "ppr_per_game": 14.95
+      "recorded_games": 14,
+      "standard_total": 105.8,
+      "half_ppr_total": 134.8,
+      "ppr_total": 163.8,
+      "ppr_per_game": 11.7
+    },
+    {
+      "player_id": "00-0034960",
+      "player": "Jakobi Meyers",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 102.2,
+      "half_ppr_total": 132.7,
+      "ppr_total": 163.2,
+      "ppr_per_game": 10.88
     },
     {
       "player_id": "00-0031588",
@@ -33013,14 +33205,14 @@
       "ppr_per_game": 14.53
     },
     {
-      "player_id": "00-0039794",
-      "player": "Braelon Allen",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 131.3,
-      "half_ppr_total": 144.3,
-      "ppr_total": 157.3,
-      "ppr_per_game": 11.24
+      "player_id": "00-0041547",
+      "player": "KC Concepcion",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 94.8,
+      "half_ppr_total": 125.8,
+      "ppr_total": 156.8,
+      "ppr_per_game": 10.45
     },
     {
       "player_id": "00-0033537",
@@ -33033,34 +33225,84 @@
       "ppr_per_game": 15.67
     },
     {
-      "player_id": "00-0041547",
-      "player": "KC Concepcion",
-      "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 92.3,
-      "half_ppr_total": 121.8,
-      "ppr_total": 151.3,
-      "ppr_per_game": 10.81
+      "player_id": "00-0037263",
+      "player": "Tyler Allgeier",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 126.7,
+      "half_ppr_total": 140.7,
+      "ppr_total": 154.7,
+      "ppr_per_game": 10.31
+    },
+    {
+      "player_id": "00-0041013",
+      "player": "Emmett Johnson",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 120.4,
+      "half_ppr_total": 136.9,
+      "ppr_total": 153.4,
+      "ppr_per_game": 10.23
+    },
+    {
+      "player_id": "00-0040666",
+      "player": "Omarion Hampton",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 131.1,
+      "half_ppr_total": 142.1,
+      "ppr_total": 153.1,
+      "ppr_per_game": 10.21
     },
     {
       "player_id": "00-0038563",
       "player": "Tre Tucker",
       "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 106.8,
-      "half_ppr_total": 128.8,
-      "ppr_total": 150.8,
-      "ppr_per_game": 10.77
+      "recorded_games": 15,
+      "standard_total": 107.6,
+      "half_ppr_total": 130.1,
+      "ppr_total": 152.6,
+      "ppr_per_game": 10.17
     },
     {
-      "player_id": "00-0039491",
-      "player": "Jalen Coker",
+      "player_id": "00-0035640",
+      "player": "DK Metcalf",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 94.5,
+      "half_ppr_total": 122.5,
+      "ppr_total": 150.5,
+      "ppr_per_game": 10.03
+    },
+    {
+      "player_id": "00-0034855",
+      "player": "Baker Mayfield",
+      "position": "QB",
+      "recorded_games": 12,
+      "standard_total": 150.44,
+      "half_ppr_total": 150.44,
+      "ppr_total": 150.44,
+      "ppr_per_game": 12.54
+    },
+    {
+      "player_id": "00-0030279",
+      "player": "Keenan Allen",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 80.3,
+      "half_ppr_total": 114.8,
+      "ppr_total": 149.3,
+      "ppr_per_game": 9.95
+    },
+    {
+      "player_id": "00-0040129",
+      "player": "Emeka Egbuka",
       "position": "WR",
       "recorded_games": 13,
-      "standard_total": 96.0,
-      "half_ppr_total": 122.5,
-      "ppr_total": 149.0,
-      "ppr_per_game": 11.46
+      "standard_total": 88.8,
+      "half_ppr_total": 118.8,
+      "ppr_total": 148.8,
+      "ppr_per_game": 11.45
     },
     {
       "player_id": "00-0023459",
@@ -33073,26 +33315,6 @@
       "ppr_per_game": 14.87
     },
     {
-      "player_id": "00-0041013",
-      "player": "Emmett Johnson",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 117.1,
-      "half_ppr_total": 132.6,
-      "ppr_total": 148.1,
-      "ppr_per_game": 10.58
-    },
-    {
-      "player_id": "00-0034960",
-      "player": "Jakobi Meyers",
-      "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 90.6,
-      "half_ppr_total": 119.1,
-      "ppr_total": 147.6,
-      "ppr_per_game": 10.54
-    },
-    {
       "player_id": "00-0031408",
       "player": "Mike Evans",
       "position": "WR",
@@ -33103,14 +33325,24 @@
       "ppr_per_game": 13.24
     },
     {
-      "player_id": "00-0040666",
-      "player": "Omarion Hampton",
+      "player_id": "00-0034975",
+      "player": "Justice Hill",
       "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 122.3,
-      "half_ppr_total": 132.3,
-      "ppr_total": 142.3,
-      "ppr_per_game": 10.16
+      "recorded_games": 15,
+      "standard_total": 104.2,
+      "half_ppr_total": 124.7,
+      "ppr_total": 145.2,
+      "ppr_per_game": 9.68
+    },
+    {
+      "player_id": "00-0040198",
+      "player": "Ollie Gordon II",
+      "position": "RB",
+      "recorded_games": 12,
+      "standard_total": 118.5,
+      "half_ppr_total": 131.0,
+      "ppr_total": 143.5,
+      "ppr_per_game": 11.96
     },
     {
       "player_id": "00-0040128",
@@ -33133,24 +33365,14 @@
       "ppr_per_game": 9.47
     },
     {
-      "player_id": "00-0035640",
-      "player": "DK Metcalf",
+      "player_id": "00-0039424",
+      "player": "Devaughn Vele",
       "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 89.8,
-      "half_ppr_total": 115.8,
-      "ppr_total": 141.8,
-      "ppr_per_game": 10.13
-    },
-    {
-      "player_id": "00-0037263",
-      "player": "Tyler Allgeier",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 113.2,
-      "half_ppr_total": 126.2,
-      "ppr_total": 139.2,
-      "ppr_per_game": 9.94
+      "recorded_games": 15,
+      "standard_total": 85.9,
+      "half_ppr_total": 113.4,
+      "ppr_total": 140.9,
+      "ppr_per_game": 9.39
     },
     {
       "player_id": "00-0038933",
@@ -33161,16 +33383,6 @@
       "half_ppr_total": 112.6,
       "ppr_total": 137.6,
       "ppr_per_game": 9.83
-    },
-    {
-      "player_id": "00-0039424",
-      "player": "Devaughn Vele",
-      "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 84.3,
-      "half_ppr_total": 110.8,
-      "ppr_total": 137.3,
-      "ppr_per_game": 9.81
     },
     {
       "player_id": "00-0041040",
@@ -33193,14 +33405,14 @@
       "ppr_per_game": 9.76
     },
     {
-      "player_id": "00-0034855",
-      "player": "Baker Mayfield",
-      "position": "QB",
-      "recorded_games": 11,
-      "standard_total": 136.36,
-      "half_ppr_total": 136.36,
-      "ppr_total": 136.36,
-      "ppr_per_game": 12.4
+      "player_id": "00-0041523",
+      "player": "Caleb Douglas",
+      "position": "WR",
+      "recorded_games": 12,
+      "standard_total": 93.6,
+      "half_ppr_total": 115.1,
+      "ppr_total": 136.6,
+      "ppr_per_game": 11.38
     },
     {
       "player_id": "00-0040715",
@@ -33223,14 +33435,24 @@
       "ppr_per_game": 13.46
     },
     {
-      "player_id": "00-0030279",
-      "player": "Keenan Allen",
+      "player_id": "00-0041037",
+      "player": "Denzel Boston",
       "position": "WR",
       "recorded_games": 14,
-      "standard_total": 72.4,
-      "half_ppr_total": 103.4,
-      "ppr_total": 134.4,
-      "ppr_per_game": 9.6
+      "standard_total": 90.9,
+      "half_ppr_total": 111.9,
+      "ppr_total": 132.9,
+      "ppr_per_game": 9.49
+    },
+    {
+      "player_id": "00-0040784",
+      "player": "Quinshon Judkins",
+      "position": "RB",
+      "recorded_games": 12,
+      "standard_total": 102.2,
+      "half_ppr_total": 117.2,
+      "ppr_total": 132.2,
+      "ppr_per_game": 11.02
     },
     {
       "player_id": "00-0036894",
@@ -33243,54 +33465,54 @@
       "ppr_per_game": 9.43
     },
     {
-      "player_id": "00-0034975",
-      "player": "Justice Hill",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 87.9,
-      "half_ppr_total": 107.9,
-      "ppr_total": 127.9,
-      "ppr_per_game": 9.14
-    },
-    {
-      "player_id": "00-0040198",
-      "player": "Ollie Gordon II",
-      "position": "RB",
-      "recorded_games": 11,
-      "standard_total": 105.7,
-      "half_ppr_total": 116.7,
-      "ppr_total": 127.7,
-      "ppr_per_game": 11.61
-    },
-    {
-      "player_id": "00-0040784",
-      "player": "Quinshon Judkins",
-      "position": "RB",
-      "recorded_games": 11,
-      "standard_total": 98.2,
-      "half_ppr_total": 112.7,
-      "ppr_total": 127.2,
-      "ppr_per_game": 11.56
-    },
-    {
-      "player_id": "00-0038621",
-      "player": "DeMario Douglas",
+      "player_id": "00-0039067",
+      "player": "Rashee Rice",
       "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 83.0,
-      "half_ppr_total": 105.0,
-      "ppr_total": 127.0,
-      "ppr_per_game": 9.07
+      "recorded_games": 12,
+      "standard_total": 76.6,
+      "half_ppr_total": 104.1,
+      "ppr_total": 131.6,
+      "ppr_per_game": 10.97
+    },
+    {
+      "player_id": "00-0038997",
+      "player": "Josh Downs",
+      "position": "WR",
+      "recorded_games": 16,
+      "standard_total": 75.7,
+      "half_ppr_total": 103.2,
+      "ppr_total": 130.7,
+      "ppr_per_game": 8.17
     },
     {
       "player_id": "00-0033090",
       "player": "Hunter Henry",
       "position": "TE",
-      "recorded_games": 14,
-      "standard_total": 77.7,
-      "half_ppr_total": 102.2,
-      "ppr_total": 126.7,
-      "ppr_per_game": 9.05
+      "recorded_games": 15,
+      "standard_total": 79.4,
+      "half_ppr_total": 104.9,
+      "ppr_total": 130.4,
+      "ppr_per_game": 8.69
+    },
+    {
+      "player_id": "00-0038621",
+      "player": "DeMario Douglas",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 83.3,
+      "half_ppr_total": 105.8,
+      "ppr_total": 128.3,
+      "ppr_per_game": 8.55
+    },
+    {
+      "player_id": "00-0039915",
+      "player": "Ladd McConkey",
+      "position": "WR",
+      "recorded_games": 12,
+      "standard_total": 83.8,
+      "half_ppr_total": 105.8,
+      "ppr_total": 127.8,
+      "ppr_per_game": 10.65
     },
     {
       "player_id": "00-0038618",
@@ -33301,16 +33523,6 @@
       "half_ppr_total": 102.4,
       "ppr_total": 126.4,
       "ppr_per_game": 8.43
-    },
-    {
-      "player_id": "00-0040129",
-      "player": "Emeka Egbuka",
-      "position": "WR",
-      "recorded_games": 12,
-      "standard_total": 73.9,
-      "half_ppr_total": 99.9,
-      "ppr_total": 125.9,
-      "ppr_per_game": 10.49
     },
     {
       "player_id": "00-0040242",
@@ -33333,16 +33545,6 @@
       "ppr_per_game": 12.5
     },
     {
-      "player_id": "00-0038997",
-      "player": "Josh Downs",
-      "position": "WR",
-      "recorded_games": 15,
-      "standard_total": 71.5,
-      "half_ppr_total": 98.0,
-      "ppr_total": 124.5,
-      "ppr_per_game": 8.3
-    },
-    {
       "player_id": "00-0033526",
       "player": "Samaje Perine",
       "position": "RB",
@@ -33363,6 +33565,16 @@
       "ppr_per_game": 8.18
     },
     {
+      "player_id": "00-0038128",
+      "player": "Malik Willis",
+      "position": "QB",
+      "recorded_games": 10,
+      "standard_total": 122.56,
+      "half_ppr_total": 122.56,
+      "ppr_total": 122.56,
+      "ppr_per_game": 12.26
+    },
+    {
       "player_id": "00-0040236",
       "player": "Kyle Monangai",
       "position": "RB",
@@ -33373,12 +33585,22 @@
       "ppr_per_game": 12.22
     },
     {
-      "player_id": "00-0037005",
-      "player": "Tommy Tremble",
+      "player_id": "00-0036970",
+      "player": "Kyle Pitts",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 73.4,
+      "half_ppr_total": 97.4,
+      "ppr_total": 121.4,
+      "ppr_per_game": 8.09
+    },
+    {
+      "player_id": "00-0036040",
+      "player": "Juwan Johnson",
       "position": "TE",
       "recorded_games": 14,
-      "standard_total": 78.7,
-      "half_ppr_total": 99.7,
+      "standard_total": 76.7,
+      "half_ppr_total": 98.7,
       "ppr_total": 120.7,
       "ppr_per_game": 8.62
     },
@@ -33393,14 +33615,24 @@
       "ppr_per_game": 13.41
     },
     {
+      "player_id": "00-0037005",
+      "player": "Tommy Tremble",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 78.6,
+      "half_ppr_total": 99.6,
+      "ppr_total": 120.6,
+      "ppr_per_game": 8.04
+    },
+    {
       "player_id": "00-0039410",
       "player": "Ryan Flournoy",
       "position": "WR",
-      "recorded_games": 13,
+      "recorded_games": 14,
       "standard_total": 72.5,
       "half_ppr_total": 96.5,
       "ppr_total": 120.5,
-      "ppr_per_game": 9.27
+      "ppr_per_game": 8.61
     },
     {
       "player_id": "00-0038797",
@@ -33423,26 +33655,6 @@
       "ppr_per_game": 8.44
     },
     {
-      "player_id": "00-0039915",
-      "player": "Ladd McConkey",
-      "position": "WR",
-      "recorded_games": 11,
-      "standard_total": 78.6,
-      "half_ppr_total": 98.1,
-      "ppr_total": 117.6,
-      "ppr_per_game": 10.69
-    },
-    {
-      "player_id": "00-0038128",
-      "player": "Malik Willis",
-      "position": "QB",
-      "recorded_games": 9,
-      "standard_total": 117.24,
-      "half_ppr_total": 117.24,
-      "ppr_total": 117.24,
-      "ppr_per_game": 13.03
-    },
-    {
       "player_id": "00-0039917",
       "player": "Michael Penix Jr.",
       "position": "QB",
@@ -33453,12 +33665,12 @@
       "ppr_per_game": 11.53
     },
     {
-      "player_id": "00-0036970",
-      "player": "Kyle Pitts",
-      "position": "TE",
+      "player_id": "00-0033906",
+      "player": "Alvin Kamara",
+      "position": "RB",
       "recorded_games": 14,
-      "standard_total": 69.8,
-      "half_ppr_total": 92.3,
+      "standard_total": 80.8,
+      "half_ppr_total": 97.8,
       "ppr_total": 114.8,
       "ppr_per_game": 8.2
     },
@@ -33473,14 +33685,14 @@
       "ppr_per_game": 8.2
     },
     {
-      "player_id": "00-0041037",
-      "player": "Denzel Boston",
+      "player_id": "00-0040170",
+      "player": "Elic Ayomanor",
       "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 77.0,
-      "half_ppr_total": 95.5,
+      "recorded_games": 15,
+      "standard_total": 76.0,
+      "half_ppr_total": 95.0,
       "ppr_total": 114.0,
-      "ppr_per_game": 8.77
+      "ppr_per_game": 7.6
     },
     {
       "player_id": "00-0034829",
@@ -33493,6 +33705,16 @@
       "ppr_per_game": 8.08
     },
     {
+      "player_id": "00-0038120",
+      "player": "Breece Hall",
+      "position": "RB",
+      "recorded_games": 10,
+      "standard_total": 86.8,
+      "half_ppr_total": 99.8,
+      "ppr_total": 112.8,
+      "ppr_per_game": 11.28
+    },
+    {
       "player_id": "00-0039923",
       "player": "J.J. McCarthy",
       "position": "QB",
@@ -33503,26 +33725,6 @@
       "ppr_per_game": 11.26
     },
     {
-      "player_id": "00-0039067",
-      "player": "Rashee Rice",
-      "position": "WR",
-      "recorded_games": 11,
-      "standard_total": 65.0,
-      "half_ppr_total": 88.5,
-      "ppr_total": 112.0,
-      "ppr_per_game": 10.18
-    },
-    {
-      "player_id": "00-0041523",
-      "player": "Caleb Douglas",
-      "position": "WR",
-      "recorded_games": 11,
-      "standard_total": 75.6,
-      "half_ppr_total": 93.1,
-      "ppr_total": 110.6,
-      "ppr_per_game": 10.05
-    },
-    {
       "player_id": "00-0034844",
       "player": "Saquon Barkley",
       "position": "RB",
@@ -33531,6 +33733,16 @@
       "half_ppr_total": 104.9,
       "ppr_total": 110.4,
       "ppr_per_game": 9.2
+    },
+    {
+      "player_id": "00-0041489",
+      "player": "Germie Bernard",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 58.4,
+      "half_ppr_total": 84.4,
+      "ppr_total": 110.4,
+      "ppr_per_game": 7.89
     },
     {
       "player_id": "00-0033908",
@@ -33553,16 +33765,6 @@
       "ppr_per_game": 7.35
     },
     {
-      "player_id": "00-0036040",
-      "player": "Juwan Johnson",
-      "position": "TE",
-      "recorded_games": 13,
-      "standard_total": 66.5,
-      "half_ppr_total": 88.0,
-      "ppr_total": 109.5,
-      "ppr_per_game": 8.42
-    },
-    {
       "player_id": "00-0034383",
       "player": "Dalton Schultz",
       "position": "TE",
@@ -33571,6 +33773,16 @@
       "half_ppr_total": 84.9,
       "ppr_total": 109.4,
       "ppr_per_game": 7.29
+    },
+    {
+      "player_id": "00-0041048",
+      "player": "Ted Hurst III",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 74.2,
+      "half_ppr_total": 91.7,
+      "ppr_total": 109.2,
+      "ppr_per_game": 7.8
     },
     {
       "player_id": "00-0038996",
@@ -33583,14 +33795,24 @@
       "ppr_per_game": 8.39
     },
     {
-      "player_id": "00-0040170",
-      "player": "Elic Ayomanor",
+      "player_id": "00-0038544",
+      "player": "Quentin Johnston",
       "position": "WR",
       "recorded_games": 14,
-      "standard_total": 71.8,
-      "half_ppr_total": 89.3,
-      "ppr_total": 106.8,
-      "ppr_per_game": 7.63
+      "standard_total": 73.7,
+      "half_ppr_total": 91.2,
+      "ppr_total": 108.7,
+      "ppr_per_game": 7.76
+    },
+    {
+      "player_id": "00-0038935",
+      "player": "Brenton Strange",
+      "position": "TE",
+      "recorded_games": 14,
+      "standard_total": 62.4,
+      "half_ppr_total": 84.9,
+      "ppr_total": 107.4,
+      "ppr_per_game": 7.67
     },
     {
       "player_id": "00-0032464",
@@ -33603,6 +33825,16 @@
       "ppr_per_game": 7.11
     },
     {
+      "player_id": "00-0036973",
+      "player": "Travis Etienne",
+      "position": "RB",
+      "recorded_games": 10,
+      "standard_total": 79.2,
+      "half_ppr_total": 92.7,
+      "ppr_total": 106.2,
+      "ppr_per_game": 10.62
+    },
+    {
       "player_id": "00-0039849",
       "player": "Marvin Harrison Jr.",
       "position": "WR",
@@ -33613,24 +33845,14 @@
       "ppr_per_game": 8.82
     },
     {
-      "player_id": "00-0038120",
-      "player": "Breece Hall",
-      "position": "RB",
-      "recorded_games": 9,
-      "standard_total": 80.8,
-      "half_ppr_total": 92.8,
-      "ppr_total": 104.8,
-      "ppr_per_game": 11.64
-    },
-    {
-      "player_id": "00-0033906",
-      "player": "Alvin Kamara",
-      "position": "RB",
+      "player_id": "00-0037741",
+      "player": "Jahan Dotson",
+      "position": "WR",
       "recorded_games": 13,
-      "standard_total": 71.5,
-      "half_ppr_total": 88.0,
-      "ppr_total": 104.5,
-      "ppr_per_game": 8.04
+      "standard_total": 76.0,
+      "half_ppr_total": 90.5,
+      "ppr_total": 105.0,
+      "ppr_per_game": 8.08
     },
     {
       "player_id": "00-0031610",
@@ -33641,16 +33863,6 @@
       "half_ppr_total": 87.0,
       "ppr_total": 103.0,
       "ppr_per_game": 8.58
-    },
-    {
-      "player_id": "00-0041489",
-      "player": "Germie Bernard",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 53.1,
-      "half_ppr_total": 77.6,
-      "ppr_total": 102.1,
-      "ppr_per_game": 7.85
     },
     {
       "player_id": "00-0031381",
@@ -33683,14 +33895,14 @@
       "ppr_per_game": 9.16
     },
     {
-      "player_id": "00-0038935",
-      "player": "Brenton Strange",
-      "position": "TE",
-      "recorded_games": 13,
-      "standard_total": 57.9,
-      "half_ppr_total": 78.9,
-      "ppr_total": 99.9,
-      "ppr_per_game": 7.68
+      "player_id": "00-0041562",
+      "player": "Fernando Mendoza",
+      "position": "QB",
+      "recorded_games": 7,
+      "standard_total": 100.52,
+      "half_ppr_total": 100.52,
+      "ppr_total": 100.52,
+      "ppr_per_game": 14.36
     },
     {
       "player_id": "00-0040126",
@@ -33713,24 +33925,24 @@
       "ppr_per_game": 9.05
     },
     {
-      "player_id": "00-0036973",
-      "player": "Travis Etienne",
-      "position": "RB",
-      "recorded_games": 9,
-      "standard_total": 73.5,
-      "half_ppr_total": 86.5,
-      "ppr_total": 99.5,
-      "ppr_per_game": 11.06
+      "player_id": "00-0034753",
+      "player": "Mark Andrews",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 45.4,
+      "half_ppr_total": 71.9,
+      "ppr_total": 98.4,
+      "ppr_per_game": 6.56
     },
     {
-      "player_id": "00-0041048",
-      "player": "Ted Hurst III",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 69.1,
-      "half_ppr_total": 84.1,
-      "ppr_total": 99.1,
-      "ppr_per_game": 7.62
+      "player_id": "00-0038129",
+      "player": "Cade Otton",
+      "position": "TE",
+      "recorded_games": 14,
+      "standard_total": 52.0,
+      "half_ppr_total": 75.0,
+      "ppr_total": 98.0,
+      "ppr_per_game": 7.0
     },
     {
       "player_id": "00-0041042",
@@ -33743,6 +33955,16 @@
       "ppr_per_game": 6.96
     },
     {
+      "player_id": "00-0035710",
+      "player": "Daniel Jones",
+      "position": "QB",
+      "recorded_games": 12,
+      "standard_total": 96.6,
+      "half_ppr_total": 96.6,
+      "ppr_total": 96.6,
+      "ppr_per_game": 8.05
+    },
+    {
       "player_id": "00-0035700",
       "player": "Josh Jacobs",
       "position": "RB",
@@ -33751,26 +33973,6 @@
       "half_ppr_total": 85.7,
       "ppr_total": 95.7,
       "ppr_per_game": 13.67
-    },
-    {
-      "player_id": "00-0038129",
-      "player": "Cade Otton",
-      "position": "TE",
-      "recorded_games": 13,
-      "standard_total": 49.4,
-      "half_ppr_total": 71.4,
-      "ppr_total": 93.4,
-      "ppr_per_game": 7.18
-    },
-    {
-      "player_id": "00-0038544",
-      "player": "Quentin Johnston",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 64.3,
-      "half_ppr_total": 78.8,
-      "ppr_total": 93.3,
-      "ppr_per_game": 7.18
     },
     {
       "player_id": "00-0039901",
@@ -33803,24 +34005,34 @@
       "ppr_per_game": 7.72
     },
     {
-      "player_id": "00-0037741",
-      "player": "Jahan Dotson",
-      "position": "WR",
-      "recorded_games": 12,
-      "standard_total": 68.3,
-      "half_ppr_total": 80.3,
-      "ppr_total": 92.3,
-      "ppr_per_game": 7.69
+      "player_id": "00-0037252",
+      "player": "Greg Dulcich",
+      "position": "TE",
+      "recorded_games": 14,
+      "standard_total": 49.2,
+      "half_ppr_total": 70.7,
+      "ppr_total": 92.2,
+      "ppr_per_game": 6.59
     },
     {
       "player_id": "00-0039890",
       "player": "Adonai Mitchell",
       "position": "WR",
-      "recorded_games": 10,
+      "recorded_games": 11,
       "standard_total": 64.9,
       "half_ppr_total": 78.4,
       "ppr_total": 91.9,
-      "ppr_per_game": 9.19
+      "ppr_per_game": 8.35
+    },
+    {
+      "player_id": "00-0040736",
+      "player": "Mason Taylor",
+      "position": "TE",
+      "recorded_games": 12,
+      "standard_total": 55.8,
+      "half_ppr_total": 73.8,
+      "ppr_total": 91.8,
+      "ppr_per_game": 7.65
     },
     {
       "player_id": "00-0033555",
@@ -33833,14 +34045,14 @@
       "ppr_per_game": 9.13
     },
     {
-      "player_id": "00-0035710",
-      "player": "Daniel Jones",
-      "position": "QB",
-      "recorded_games": 11,
-      "standard_total": 90.76,
-      "half_ppr_total": 90.76,
-      "ppr_total": 90.76,
-      "ppr_per_game": 8.25
+      "player_id": "00-0041032",
+      "player": "Kenyon Sadiq",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 54.2,
+      "half_ppr_total": 72.7,
+      "ppr_total": 91.2,
+      "ppr_per_game": 6.08
     },
     {
       "player_id": "00-0031503",
@@ -33853,14 +34065,14 @@
       "ppr_per_game": 6.97
     },
     {
-      "player_id": "00-0037252",
-      "player": "Greg Dulcich",
-      "position": "TE",
+      "player_id": "00-0036158",
+      "player": "J.K. Dobbins",
+      "position": "RB",
       "recorded_games": 13,
-      "standard_total": 48.6,
-      "half_ppr_total": 69.6,
-      "ppr_total": 90.6,
-      "ppr_per_game": 6.97
+      "standard_total": 78.7,
+      "half_ppr_total": 84.2,
+      "ppr_total": 89.7,
+      "ppr_per_game": 6.9
     },
     {
       "player_id": "00-0033110",
@@ -33873,44 +34085,24 @@
       "ppr_per_game": 6.4
     },
     {
-      "player_id": "00-0034753",
-      "player": "Mark Andrews",
-      "position": "TE",
-      "recorded_games": 14,
-      "standard_total": 41.5,
-      "half_ppr_total": 65.5,
-      "ppr_total": 89.5,
-      "ppr_per_game": 6.39
-    },
-    {
       "player_id": "00-0039894",
       "player": "Xavier Worthy",
       "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 50.3,
-      "half_ppr_total": 69.8,
-      "ppr_total": 89.3,
-      "ppr_per_game": 6.38
+      "recorded_games": 15,
+      "standard_total": 50.5,
+      "half_ppr_total": 70.0,
+      "ppr_total": 89.5,
+      "ppr_per_game": 5.97
     },
     {
-      "player_id": "00-0041562",
-      "player": "Fernando Mendoza",
-      "position": "QB",
-      "recorded_games": 6,
-      "standard_total": 89.28,
-      "half_ppr_total": 89.28,
-      "ppr_total": 89.28,
-      "ppr_per_game": 14.88
-    },
-    {
-      "player_id": "00-0040736",
-      "player": "Mason Taylor",
-      "position": "TE",
-      "recorded_games": 11,
-      "standard_total": 54.3,
-      "half_ppr_total": 71.3,
-      "ppr_total": 88.3,
-      "ppr_per_game": 8.03
+      "player_id": "00-0040162",
+      "player": "Dylan Sampson",
+      "position": "RB",
+      "recorded_games": 10,
+      "standard_total": 56.2,
+      "half_ppr_total": 72.2,
+      "ppr_total": 88.2,
+      "ppr_per_game": 8.82
     },
     {
       "player_id": "00-0034351",
@@ -33926,11 +34118,11 @@
       "player_id": "00-0038611",
       "player": "Chris Rodriguez Jr.",
       "position": "RB",
-      "recorded_games": 13,
-      "standard_total": 80.5,
-      "half_ppr_total": 83.5,
-      "ppr_total": 86.5,
-      "ppr_per_game": 6.65
+      "recorded_games": 14,
+      "standard_total": 80.8,
+      "half_ppr_total": 83.8,
+      "ppr_total": 86.8,
+      "ppr_per_game": 6.2
     },
     {
       "player_id": "00-0040009",
@@ -33941,6 +34133,16 @@
       "half_ppr_total": 71.6,
       "ppr_total": 86.1,
       "ppr_per_game": 8.61
+    },
+    {
+      "player_id": "00-0041511",
+      "player": "Omar Cooper Jr.",
+      "position": "WR",
+      "recorded_games": 7,
+      "standard_total": 58.1,
+      "half_ppr_total": 72.1,
+      "ppr_total": 86.1,
+      "ppr_per_game": 12.3
     },
     {
       "player_id": "00-0039165",
@@ -33963,14 +34165,34 @@
       "ppr_per_game": 7.8
     },
     {
+      "player_id": "00-0033921",
+      "player": "Chris Godwin Jr.",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 41.3,
+      "half_ppr_total": 63.3,
+      "ppr_total": 85.3,
+      "ppr_per_game": 6.09
+    },
+    {
       "player_id": "00-0041100",
       "player": "Josh Cameron",
       "position": "WR",
-      "recorded_games": 14,
+      "recorded_games": 15,
       "standard_total": 56.1,
       "half_ppr_total": 70.6,
       "ppr_total": 85.1,
-      "ppr_per_game": 6.08
+      "ppr_per_game": 5.67
+    },
+    {
+      "player_id": "00-0038558",
+      "player": "Darnell Washington",
+      "position": "TE",
+      "recorded_games": 14,
+      "standard_total": 56.0,
+      "half_ppr_total": 70.5,
+      "ppr_total": 85.0,
+      "ppr_per_game": 6.07
     },
     {
       "player_id": "00-0039398",
@@ -33983,14 +34205,34 @@
       "ppr_per_game": 14.13
     },
     {
-      "player_id": "00-0041032",
-      "player": "Kenyon Sadiq",
+      "player_id": "00-0040584",
+      "player": "Gunnar Helm",
       "position": "TE",
       "recorded_games": 14,
-      "standard_total": 51.2,
-      "half_ppr_total": 67.7,
-      "ppr_total": 84.2,
-      "ppr_per_game": 6.01
+      "standard_total": 44.8,
+      "half_ppr_total": 64.3,
+      "ppr_total": 83.8,
+      "ppr_per_game": 5.99
+    },
+    {
+      "player_id": "00-0036407",
+      "player": "Jerry Jeudy",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 50.5,
+      "half_ppr_total": 67.0,
+      "ppr_total": 83.5,
+      "ppr_per_game": 5.96
+    },
+    {
+      "player_id": "00-0039373",
+      "player": "Audric Estime",
+      "position": "RB",
+      "recorded_games": 8,
+      "standard_total": 76.2,
+      "half_ppr_total": 79.7,
+      "ppr_total": 83.2,
+      "ppr_per_game": 10.4
     },
     {
       "player_id": "00-0037742",
@@ -34013,6 +34255,16 @@
       "ppr_per_game": 6.35
     },
     {
+      "player_id": "00-0041052",
+      "player": "Kaelon Black",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 74.6,
+      "half_ppr_total": 78.6,
+      "ppr_total": 82.6,
+      "ppr_per_game": 5.51
+    },
+    {
       "player_id": "00-0040024",
       "player": "Darius Cooper",
       "position": "WR",
@@ -34023,34 +34275,14 @@
       "ppr_per_game": 6.35
     },
     {
-      "player_id": "00-0040584",
-      "player": "Gunnar Helm",
-      "position": "TE",
-      "recorded_games": 13,
-      "standard_total": 44.1,
-      "half_ppr_total": 63.1,
-      "ppr_total": 82.1,
-      "ppr_per_game": 6.32
-    },
-    {
-      "player_id": "00-0041052",
-      "player": "Kaelon Black",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 73.6,
-      "half_ppr_total": 77.6,
-      "ppr_total": 81.6,
-      "ppr_per_game": 5.83
-    },
-    {
-      "player_id": "00-0036407",
-      "player": "Jerry Jeudy",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 49.3,
-      "half_ppr_total": 65.3,
-      "ppr_total": 81.3,
-      "ppr_per_game": 6.25
+      "player_id": "00-0039376",
+      "player": "Spencer Rattler",
+      "position": "QB",
+      "recorded_games": 5,
+      "standard_total": 81.3,
+      "half_ppr_total": 81.8,
+      "ppr_total": 82.3,
+      "ppr_per_game": 16.46
     },
     {
       "player_id": "00-0038117",
@@ -34083,16 +34315,6 @@
       "ppr_per_game": 16.0
     },
     {
-      "player_id": "00-0036158",
-      "player": "J.K. Dobbins",
-      "position": "RB",
-      "recorded_games": 12,
-      "standard_total": 69.8,
-      "half_ppr_total": 74.8,
-      "ppr_total": 79.8,
-      "ppr_per_game": 6.65
-    },
-    {
       "player_id": "00-0036919",
       "player": "Kenny Gainwell",
       "position": "RB",
@@ -34103,24 +34325,24 @@
       "ppr_per_game": 7.25
     },
     {
-      "player_id": "00-0040162",
-      "player": "Dylan Sampson",
-      "position": "RB",
-      "recorded_games": 9,
-      "standard_total": 51.6,
-      "half_ppr_total": 65.6,
-      "ppr_total": 79.6,
-      "ppr_per_game": 8.84
+      "player_id": "00-0040668",
+      "player": "Shedeur Sanders",
+      "position": "QB",
+      "recorded_games": 8,
+      "standard_total": 79.52,
+      "half_ppr_total": 79.52,
+      "ppr_total": 79.52,
+      "ppr_per_game": 9.94
     },
     {
-      "player_id": "00-0038558",
-      "player": "Darnell Washington",
-      "position": "TE",
-      "recorded_games": 13,
-      "standard_total": 53.1,
-      "half_ppr_total": 66.1,
-      "ppr_total": 79.1,
-      "ppr_per_game": 6.08
+      "player_id": "00-0036139",
+      "player": "Rico Dowdle",
+      "position": "RB",
+      "recorded_games": 12,
+      "standard_total": 51.5,
+      "half_ppr_total": 65.5,
+      "ppr_total": 79.5,
+      "ppr_per_game": 6.63
     },
     {
       "player_id": "00-0034796",
@@ -34131,6 +34353,16 @@
       "half_ppr_total": 79.08,
       "ppr_total": 79.08,
       "ppr_per_game": 15.82
+    },
+    {
+      "player_id": "00-0037816",
+      "player": "Romeo Doubs",
+      "position": "WR",
+      "recorded_games": 10,
+      "standard_total": 55.8,
+      "half_ppr_total": 67.3,
+      "ppr_total": 78.8,
+      "ppr_per_game": 7.88
     },
     {
       "player_id": "00-0036244",
@@ -34163,26 +34395,6 @@
       "ppr_per_game": 5.95
     },
     {
-      "player_id": "00-0037816",
-      "player": "Romeo Doubs",
-      "position": "WR",
-      "recorded_games": 9,
-      "standard_total": 55.1,
-      "half_ppr_total": 66.1,
-      "ppr_total": 77.1,
-      "ppr_per_game": 8.57
-    },
-    {
-      "player_id": "00-0033921",
-      "player": "Chris Godwin Jr.",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 35.5,
-      "half_ppr_total": 56.0,
-      "ppr_total": 76.5,
-      "ppr_per_game": 5.88
-    },
-    {
       "player_id": "00-0034348",
       "player": "Courtland Sutton",
       "position": "WR",
@@ -34201,16 +34413,6 @@
       "half_ppr_total": 67.7,
       "ppr_total": 75.7,
       "ppr_per_game": 9.46
-    },
-    {
-      "player_id": "00-0036139",
-      "player": "Rico Dowdle",
-      "position": "RB",
-      "recorded_games": 11,
-      "standard_total": 48.4,
-      "half_ppr_total": 61.9,
-      "ppr_total": 75.4,
-      "ppr_per_game": 6.85
     },
     {
       "player_id": "00-0038608",
@@ -34233,6 +34435,26 @@
       "ppr_per_game": 12.26
     },
     {
+      "player_id": "00-0041029",
+      "player": "Jordyn Tyson",
+      "position": "WR",
+      "recorded_games": 8,
+      "standard_total": 38.6,
+      "half_ppr_total": 55.6,
+      "ppr_total": 72.6,
+      "ppr_per_game": 9.07
+    },
+    {
+      "player_id": "00-0039530",
+      "player": "Brevyn Spann-Ford",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 44.0,
+      "half_ppr_total": 58.0,
+      "ppr_total": 72.0,
+      "ppr_per_game": 4.8
+    },
+    {
       "player_id": "00-0038977",
       "player": "Tank Dell",
       "position": "WR",
@@ -34251,16 +34473,6 @@
       "half_ppr_total": 52.4,
       "ppr_total": 69.9,
       "ppr_per_game": 5.38
-    },
-    {
-      "player_id": "00-0041511",
-      "player": "Omar Cooper Jr.",
-      "position": "WR",
-      "recorded_games": 6,
-      "standard_total": 45.9,
-      "half_ppr_total": 57.9,
-      "ppr_total": 69.9,
-      "ppr_per_game": 11.65
     },
     {
       "player_id": "00-0032951",
@@ -34283,6 +34495,66 @@
       "ppr_per_game": 4.54
     },
     {
+      "player_id": "00-0041525",
+      "player": "Chris Bell",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 40.9,
+      "half_ppr_total": 54.4,
+      "ppr_total": 67.9,
+      "ppr_per_game": 4.85
+    },
+    {
+      "player_id": "00-0039739",
+      "player": "Roman Wilson",
+      "position": "WR",
+      "recorded_games": 11,
+      "standard_total": 45.7,
+      "half_ppr_total": 56.7,
+      "ppr_total": 67.7,
+      "ppr_per_game": 6.15
+    },
+    {
+      "player_id": "00-0038951",
+      "player": "Sean Tucker",
+      "position": "RB",
+      "recorded_games": 10,
+      "standard_total": 63.5,
+      "half_ppr_total": 65.5,
+      "ppr_total": 67.5,
+      "ppr_per_game": 6.75
+    },
+    {
+      "player_id": "00-0041368",
+      "player": "Harrison Wallace III",
+      "position": "WR",
+      "recorded_games": 6,
+      "standard_total": 40.3,
+      "half_ppr_total": 53.8,
+      "ppr_total": 67.3,
+      "ppr_per_game": 11.22
+    },
+    {
+      "player_id": "00-0041027",
+      "player": "Jeremiyah Love",
+      "position": "RB",
+      "recorded_games": 7,
+      "standard_total": 53.2,
+      "half_ppr_total": 60.2,
+      "ppr_total": 67.2,
+      "ppr_per_game": 9.6
+    },
+    {
+      "player_id": "00-0038476",
+      "player": "Tommy DeVito",
+      "position": "QB",
+      "recorded_games": 8,
+      "standard_total": 66.98,
+      "half_ppr_total": 66.98,
+      "ppr_total": 66.98,
+      "ppr_per_game": 8.37
+    },
+    {
       "player_id": "00-0040138",
       "player": "Jaylin Noel",
       "position": "WR",
@@ -34293,24 +34565,24 @@
       "ppr_per_game": 9.53
     },
     {
-      "player_id": "00-0038476",
-      "player": "Tommy DeVito",
-      "position": "QB",
-      "recorded_games": 7,
-      "standard_total": 65.02,
-      "half_ppr_total": 65.02,
-      "ppr_total": 65.02,
-      "ppr_per_game": 9.29
+      "player_id": "00-0036637",
+      "player": "Noah Gray",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 36.5,
+      "half_ppr_total": 51.0,
+      "ppr_total": 65.5,
+      "ppr_per_game": 4.37
     },
     {
-      "player_id": "00-0040668",
-      "player": "Shedeur Sanders",
-      "position": "QB",
-      "recorded_games": 7,
-      "standard_total": 64.84,
-      "half_ppr_total": 64.84,
-      "ppr_total": 64.84,
-      "ppr_per_game": 9.26
+      "player_id": "00-0037746",
+      "player": "Brian Robinson",
+      "position": "RB",
+      "recorded_games": 8,
+      "standard_total": 56.1,
+      "half_ppr_total": 60.6,
+      "ppr_total": 65.1,
+      "ppr_per_game": 8.14
     },
     {
       "player_id": "00-0040187",
@@ -34321,26 +34593,6 @@
       "half_ppr_total": 51.6,
       "ppr_total": 64.6,
       "ppr_per_game": 4.61
-    },
-    {
-      "player_id": "00-0036637",
-      "player": "Noah Gray",
-      "position": "TE",
-      "recorded_games": 14,
-      "standard_total": 35.9,
-      "half_ppr_total": 49.9,
-      "ppr_total": 63.9,
-      "ppr_per_game": 4.56
-    },
-    {
-      "player_id": "00-0039739",
-      "player": "Roman Wilson",
-      "position": "WR",
-      "recorded_games": 10,
-      "standard_total": 43.9,
-      "half_ppr_total": 53.9,
-      "ppr_total": 63.9,
-      "ppr_per_game": 6.39
     },
     {
       "player_id": "00-0040785",
@@ -34363,6 +34615,16 @@
       "ppr_per_game": 4.91
     },
     {
+      "player_id": "00-0035644",
+      "player": "Noah Fant",
+      "position": "TE",
+      "recorded_games": 14,
+      "standard_total": 42.7,
+      "half_ppr_total": 53.2,
+      "ppr_total": 63.7,
+      "ppr_per_game": 4.55
+    },
+    {
       "player_id": "00-0033699",
       "player": "Austin Ekeler",
       "position": "RB",
@@ -34371,6 +34633,26 @@
       "half_ppr_total": 54.6,
       "ppr_total": 63.6,
       "ppr_per_game": 5.3
+    },
+    {
+      "player_id": "00-0040878",
+      "player": "Mike Washington Jr.",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 58.3,
+      "half_ppr_total": 60.8,
+      "ppr_total": 63.3,
+      "ppr_per_game": 4.22
+    },
+    {
+      "player_id": "00-0041529",
+      "player": "Kevin Coleman Jr.",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 44.4,
+      "half_ppr_total": 53.4,
+      "ppr_total": 62.4,
+      "ppr_per_game": 4.46
     },
     {
       "player_id": "00-0035704",
@@ -34396,11 +34678,11 @@
       "player_id": "00-0037614",
       "player": "John Metchie III",
       "position": "WR",
-      "recorded_games": 12,
+      "recorded_games": 13,
       "standard_total": 39.3,
       "half_ppr_total": 50.3,
       "ppr_total": 61.3,
-      "ppr_per_game": 5.11
+      "ppr_per_game": 4.72
     },
     {
       "player_id": "00-0039811",
@@ -34413,104 +34695,54 @@
       "ppr_per_game": 6.13
     },
     {
-      "player_id": "00-0037746",
-      "player": "Brian Robinson",
-      "position": "RB",
-      "recorded_games": 7,
-      "standard_total": 52.9,
-      "half_ppr_total": 56.4,
-      "ppr_total": 59.9,
-      "ppr_per_game": 8.56
-    },
-    {
-      "player_id": "00-0041529",
-      "player": "Kevin Coleman Jr.",
+      "player_id": "00-0040870",
+      "player": "Ja'Kobi Lane",
       "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 42.8,
-      "half_ppr_total": 51.3,
-      "ppr_total": 59.8,
-      "ppr_per_game": 4.6
-    },
-    {
-      "player_id": "00-0040878",
-      "player": "Mike Washington Jr.",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 55.6,
-      "half_ppr_total": 57.6,
-      "ppr_total": 59.6,
-      "ppr_per_game": 4.26
-    },
-    {
-      "player_id": "00-0039373",
-      "player": "Audric Estime",
-      "position": "RB",
-      "recorded_games": 7,
-      "standard_total": 55.5,
-      "half_ppr_total": 57.5,
-      "ppr_total": 59.5,
-      "ppr_per_game": 8.5
-    },
-    {
-      "player_id": "00-0035644",
-      "player": "Noah Fant",
-      "position": "TE",
-      "recorded_games": 13,
-      "standard_total": 39.1,
+      "recorded_games": 9,
+      "standard_total": 37.1,
       "half_ppr_total": 49.1,
-      "ppr_total": 59.1,
-      "ppr_per_game": 4.55
+      "ppr_total": 61.1,
+      "ppr_per_game": 6.79
+    },
+    {
+      "player_id": "00-0040189",
+      "player": "Oronde Gadsden II",
+      "position": "TE",
+      "recorded_games": 14,
+      "standard_total": 36.9,
+      "half_ppr_total": 48.9,
+      "ppr_total": 60.9,
+      "ppr_per_game": 4.35
     },
     {
       "player_id": "00-0040466",
       "player": "Raheim Sanders",
       "position": "RB",
-      "recorded_games": 9,
-      "standard_total": 45.9,
-      "half_ppr_total": 52.4,
-      "ppr_total": 58.9,
-      "ppr_per_game": 6.54
+      "recorded_games": 10,
+      "standard_total": 46.3,
+      "half_ppr_total": 53.3,
+      "ppr_total": 60.3,
+      "ppr_per_game": 6.03
     },
     {
-      "player_id": "00-0041368",
-      "player": "Harrison Wallace III",
+      "player_id": "00-0039451",
+      "player": "Isaiah Williams",
       "position": "WR",
-      "recorded_games": 5,
-      "standard_total": 35.3,
-      "half_ppr_total": 46.8,
-      "ppr_total": 58.3,
-      "ppr_per_game": 11.66
+      "recorded_games": 14,
+      "standard_total": 42.2,
+      "half_ppr_total": 51.2,
+      "ppr_total": 60.2,
+      "ppr_per_game": 4.3
     },
     {
       "player_id": "00-0040237",
       "player": "Tez Johnson",
       "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 40.2,
-      "half_ppr_total": 49.2,
-      "ppr_total": 58.2,
-      "ppr_per_game": 4.16
-    },
-    {
-      "player_id": "00-0041029",
-      "player": "Jordyn Tyson",
-      "position": "WR",
-      "recorded_games": 7,
-      "standard_total": 30.0,
-      "half_ppr_total": 44.0,
-      "ppr_total": 58.0,
-      "ppr_per_game": 8.29
-    },
-    {
-      "player_id": "00-0039376",
-      "player": "Spencer Rattler",
-      "position": "QB",
-      "recorded_games": 4,
-      "standard_total": 56.78,
-      "half_ppr_total": 57.28,
-      "ppr_total": 57.78,
-      "ppr_per_game": 14.45
+      "recorded_games": 15,
+      "standard_total": 39.8,
+      "half_ppr_total": 49.3,
+      "ppr_total": 58.8,
+      "ppr_per_game": 3.92
     },
     {
       "player_id": "00-0037545",
@@ -34523,14 +34755,14 @@
       "ppr_per_game": 4.44
     },
     {
-      "player_id": "00-0041525",
-      "player": "Chris Bell",
+      "player_id": "00-0041070",
+      "player": "Reggie Virgil",
       "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 34.3,
-      "half_ppr_total": 45.8,
-      "ppr_total": 57.3,
-      "ppr_per_game": 4.41
+      "recorded_games": 6,
+      "standard_total": 45.2,
+      "half_ppr_total": 51.2,
+      "ppr_total": 57.2,
+      "ppr_per_game": 9.53
     },
     {
       "player_id": "00-0035250",
@@ -34543,44 +34775,44 @@
       "ppr_per_game": 5.19
     },
     {
-      "player_id": "00-0040172",
-      "player": "Jordan Watkins",
-      "position": "WR",
-      "recorded_games": 9,
-      "standard_total": 40.5,
-      "half_ppr_total": 48.5,
-      "ppr_total": 56.5,
-      "ppr_per_game": 6.28
-    },
-    {
-      "player_id": "00-0040887",
-      "player": "Josh Cuevas",
-      "position": "TE",
-      "recorded_games": 11,
-      "standard_total": 38.4,
-      "half_ppr_total": 47.4,
-      "ppr_total": 56.4,
-      "ppr_per_game": 5.13
-    },
-    {
-      "player_id": "00-0040189",
-      "player": "Oronde Gadsden II",
+      "player_id": "00-0038046",
+      "player": "Charlie Kolar",
       "position": "TE",
       "recorded_games": 13,
-      "standard_total": 33.1,
-      "half_ppr_total": 44.6,
-      "ppr_total": 56.1,
-      "ppr_per_game": 4.32
+      "standard_total": 30.6,
+      "half_ppr_total": 43.6,
+      "ppr_total": 56.6,
+      "ppr_per_game": 4.35
     },
     {
       "player_id": "00-0038454",
       "player": "Keaton Mitchell",
       "position": "RB",
-      "recorded_games": 13,
-      "standard_total": 34.8,
-      "half_ppr_total": 45.3,
-      "ppr_total": 55.8,
-      "ppr_per_game": 4.29
+      "recorded_games": 14,
+      "standard_total": 35.5,
+      "half_ppr_total": 46.0,
+      "ppr_total": 56.5,
+      "ppr_per_game": 4.04
+    },
+    {
+      "player_id": "00-0040172",
+      "player": "Jordan Watkins",
+      "position": "WR",
+      "recorded_games": 10,
+      "standard_total": 40.5,
+      "half_ppr_total": 48.5,
+      "ppr_total": 56.5,
+      "ppr_per_game": 5.65
+    },
+    {
+      "player_id": "00-0040887",
+      "player": "Josh Cuevas",
+      "position": "TE",
+      "recorded_games": 12,
+      "standard_total": 38.4,
+      "half_ppr_total": 47.4,
+      "ppr_total": 56.4,
+      "ppr_per_game": 4.7
     },
     {
       "player_id": "00-0040705",
@@ -34591,6 +34823,16 @@
       "half_ppr_total": 43.2,
       "ppr_total": 55.7,
       "ppr_per_game": 5.06
+    },
+    {
+      "player_id": "00-0039893",
+      "player": "Brian Thomas Jr.",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 38.6,
+      "half_ppr_total": 47.1,
+      "ppr_total": 55.6,
+      "ppr_per_game": 3.97
     },
     {
       "player_id": "00-0040669",
@@ -34643,6 +34885,16 @@
       "ppr_per_game": 10.89
     },
     {
+      "player_id": "00-0041044",
+      "player": "Zachariah Branch",
+      "position": "WR",
+      "recorded_games": 12,
+      "standard_total": 31.6,
+      "half_ppr_total": 42.6,
+      "ppr_total": 53.6,
+      "ppr_per_game": 4.47
+    },
+    {
       "player_id": "00-0038393",
       "player": "Dontayvion Wicks",
       "position": "WR",
@@ -34653,24 +34905,24 @@
       "ppr_per_game": 8.9
     },
     {
-      "player_id": "00-0041027",
-      "player": "Jeremiyah Love",
-      "position": "RB",
-      "recorded_games": 6,
-      "standard_total": 42.4,
-      "half_ppr_total": 47.9,
-      "ppr_total": 53.4,
-      "ppr_per_game": 8.9
+      "player_id": "00-0034837",
+      "player": "Calvin Ridley",
+      "position": "WR",
+      "recorded_games": 11,
+      "standard_total": 34.1,
+      "half_ppr_total": 43.6,
+      "ppr_total": 53.1,
+      "ppr_per_game": 4.83
     },
     {
-      "player_id": "00-0041070",
-      "player": "Reggie Virgil",
+      "player_id": "00-0040890",
+      "player": "Cyrus Allen",
       "position": "WR",
-      "recorded_games": 5,
-      "standard_total": 42.7,
-      "half_ppr_total": 47.7,
+      "recorded_games": 13,
+      "standard_total": 37.7,
+      "half_ppr_total": 45.2,
       "ppr_total": 52.7,
-      "ppr_per_game": 10.54
+      "ppr_per_game": 4.05
     },
     {
       "player_id": "00-0033307",
@@ -34693,44 +34945,14 @@
       "ppr_per_game": 7.46
     },
     {
-      "player_id": "00-0039893",
-      "player": "Brian Thomas Jr.",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 36.1,
-      "half_ppr_total": 44.1,
-      "ppr_total": 52.1,
-      "ppr_per_game": 4.01
-    },
-    {
-      "player_id": "00-0039451",
-      "player": "Isaiah Williams",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 34.0,
-      "half_ppr_total": 42.5,
-      "ppr_total": 51.0,
-      "ppr_per_game": 3.92
-    },
-    {
       "player_id": "00-0040563",
       "player": "Efton Chism III",
       "position": "WR",
-      "recorded_games": 10,
-      "standard_total": 30.84,
-      "half_ppr_total": 40.84,
-      "ppr_total": 50.84,
-      "ppr_per_game": 5.08
-    },
-    {
-      "player_id": "00-0039530",
-      "player": "Brevyn Spann-Ford",
-      "position": "TE",
-      "recorded_games": 14,
-      "standard_total": 28.7,
-      "half_ppr_total": 39.7,
-      "ppr_total": 50.7,
-      "ppr_per_game": 3.62
+      "recorded_games": 11,
+      "standard_total": 31.14,
+      "half_ppr_total": 41.64,
+      "ppr_total": 52.14,
+      "ppr_per_game": 4.74
     },
     {
       "player_id": "00-0027973",
@@ -34773,26 +34995,6 @@
       "ppr_per_game": 3.87
     },
     {
-      "player_id": "00-0040890",
-      "player": "Cyrus Allen",
-      "position": "WR",
-      "recorded_games": 12,
-      "standard_total": 35.7,
-      "half_ppr_total": 42.7,
-      "ppr_total": 49.7,
-      "ppr_per_game": 4.14
-    },
-    {
-      "player_id": "00-0038046",
-      "player": "Charlie Kolar",
-      "position": "TE",
-      "recorded_games": 12,
-      "standard_total": 26.2,
-      "half_ppr_total": 37.7,
-      "ppr_total": 49.2,
-      "ppr_per_game": 4.1
-    },
-    {
       "player_id": "00-0036309",
       "player": "Darnell Mooney",
       "position": "WR",
@@ -34803,6 +35005,16 @@
       "ppr_per_game": 3.78
     },
     {
+      "player_id": "00-0040522",
+      "player": "Xavier Restrepo",
+      "position": "WR",
+      "recorded_games": 8,
+      "standard_total": 20.7,
+      "half_ppr_total": 34.7,
+      "ppr_total": 48.7,
+      "ppr_per_game": 6.09
+    },
+    {
       "player_id": "00-0034771",
       "player": "Mason Rudolph",
       "position": "QB",
@@ -34811,16 +35023,6 @@
       "half_ppr_total": 48.5,
       "ppr_total": 48.5,
       "ppr_per_game": 6.93
-    },
-    {
-      "player_id": "00-0040870",
-      "player": "Ja'Kobi Lane",
-      "position": "WR",
-      "recorded_games": 8,
-      "standard_total": 29.3,
-      "half_ppr_total": 38.8,
-      "ppr_total": 48.3,
-      "ppr_per_game": 6.04
     },
     {
       "player_id": "00-0039816",
@@ -34863,6 +35065,16 @@
       "ppr_per_game": 5.24
     },
     {
+      "player_id": "00-0041503",
+      "player": "Nate Boerkircher",
+      "position": "TE",
+      "recorded_games": 13,
+      "standard_total": 32.0,
+      "half_ppr_total": 39.5,
+      "ppr_total": 47.0,
+      "ppr_per_game": 3.62
+    },
+    {
       "player_id": "00-0034981",
       "player": "Foster Moreau",
       "position": "TE",
@@ -34871,6 +35083,16 @@
       "half_ppr_total": 40.1,
       "ppr_total": 46.6,
       "ppr_per_game": 5.18
+    },
+    {
+      "player_id": "00-0034365",
+      "player": "Ian Thomas",
+      "position": "TE",
+      "recorded_games": 8,
+      "standard_total": 29.0,
+      "half_ppr_total": 37.5,
+      "ppr_total": 46.0,
+      "ppr_per_game": 5.75
     },
     {
       "player_id": "00-0035659",
@@ -34883,26 +35105,6 @@
       "ppr_per_game": 9.2
     },
     {
-      "player_id": "00-0041044",
-      "player": "Zachariah Branch",
-      "position": "WR",
-      "recorded_games": 11,
-      "standard_total": 27.7,
-      "half_ppr_total": 36.7,
-      "ppr_total": 45.7,
-      "ppr_per_game": 4.15
-    },
-    {
-      "player_id": "00-0038951",
-      "player": "Sean Tucker",
-      "position": "RB",
-      "recorded_games": 9,
-      "standard_total": 44.6,
-      "half_ppr_total": 45.1,
-      "ppr_total": 45.6,
-      "ppr_per_game": 5.07
-    },
-    {
       "player_id": "00-0039074",
       "player": "Davis Allen",
       "position": "TE",
@@ -34911,6 +35113,16 @@
       "half_ppr_total": 37.9,
       "ppr_total": 45.4,
       "ppr_per_game": 4.54
+    },
+    {
+      "player_id": "00-0033885",
+      "player": "David Njoku",
+      "position": "TE",
+      "recorded_games": 8,
+      "standard_total": 23.9,
+      "half_ppr_total": 34.4,
+      "ppr_total": 44.9,
+      "ppr_per_game": 5.61
     },
     {
       "player_id": "00-0038104",
@@ -34933,14 +35145,14 @@
       "ppr_per_game": 3.74
     },
     {
-      "player_id": "00-0041503",
-      "player": "Nate Boerkircher",
-      "position": "TE",
-      "recorded_games": 12,
-      "standard_total": 30.6,
-      "half_ppr_total": 37.6,
+      "player_id": "00-0040556",
+      "player": "Corey Kiner",
+      "position": "RB",
+      "recorded_games": 15,
+      "standard_total": 42.6,
+      "half_ppr_total": 43.6,
       "ppr_total": 44.6,
-      "ppr_per_game": 3.72
+      "ppr_per_game": 2.97
     },
     {
       "player_id": "00-0038685",
@@ -34953,44 +35165,34 @@
       "ppr_per_game": 4.41
     },
     {
-      "player_id": "00-0040556",
-      "player": "Corey Kiner",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 40.2,
-      "half_ppr_total": 41.2,
-      "ppr_total": 42.2,
-      "ppr_per_game": 3.01
-    },
-    {
-      "player_id": "00-0040522",
-      "player": "Xavier Restrepo",
-      "position": "WR",
-      "recorded_games": 7,
-      "standard_total": 17.7,
-      "half_ppr_total": 29.7,
-      "ppr_total": 41.7,
-      "ppr_per_game": 5.96
+      "player_id": "00-0040879",
+      "player": "Matthew Hibner",
+      "position": "TE",
+      "recorded_games": 11,
+      "standard_total": 25.7,
+      "half_ppr_total": 34.2,
+      "ppr_total": 42.7,
+      "ppr_per_game": 3.88
     },
     {
       "player_id": "00-0037157",
       "player": "Bam Knight",
       "position": "RB",
-      "recorded_games": 9,
+      "recorded_games": 10,
       "standard_total": 33.3,
       "half_ppr_total": 37.3,
       "ppr_total": 41.3,
-      "ppr_per_game": 4.59
+      "ppr_per_game": 4.13
     },
     {
       "player_id": "00-0040131",
       "player": "Kyle Williams",
       "position": "WR",
-      "recorded_games": 13,
+      "recorded_games": 14,
       "standard_total": 33.3,
       "half_ppr_total": 37.3,
       "ppr_total": 41.3,
-      "ppr_per_game": 3.18
+      "ppr_per_game": 2.95
     },
     {
       "player_id": "00-0035631",
@@ -35003,14 +35205,14 @@
       "ppr_per_game": 4.1
     },
     {
-      "player_id": "00-0033885",
-      "player": "David Njoku",
-      "position": "TE",
-      "recorded_games": 7,
-      "standard_total": 21.8,
-      "half_ppr_total": 31.3,
-      "ppr_total": 40.8,
-      "ppr_per_game": 5.83
+      "player_id": "00-0037801",
+      "player": "KaVontae Turpin",
+      "position": "WR",
+      "recorded_games": 11,
+      "standard_total": 34.0,
+      "half_ppr_total": 37.5,
+      "ppr_total": 41.0,
+      "ppr_per_game": 3.73
     },
     {
       "player_id": "00-0038551",
@@ -35023,6 +35225,16 @@
       "ppr_per_game": 5.77
     },
     {
+      "player_id": "00-0032775",
+      "player": "Demarcus Robinson",
+      "position": "WR",
+      "recorded_games": 6,
+      "standard_total": 25.6,
+      "half_ppr_total": 32.6,
+      "ppr_total": 39.6,
+      "ppr_per_game": 6.6
+    },
+    {
       "player_id": "00-0035689",
       "player": "Dawson Knox",
       "position": "TE",
@@ -35033,14 +35245,14 @@
       "ppr_per_game": 2.81
     },
     {
-      "player_id": "00-0037801",
-      "player": "KaVontae Turpin",
+      "player_id": "00-0037291",
+      "player": "Jalen Nailor",
       "position": "WR",
-      "recorded_games": 10,
-      "standard_total": 33.2,
-      "half_ppr_total": 36.2,
-      "ppr_total": 39.2,
-      "ppr_per_game": 3.92
+      "recorded_games": 11,
+      "standard_total": 20.9,
+      "half_ppr_total": 29.9,
+      "ppr_total": 38.9,
+      "ppr_per_game": 3.54
     },
     {
       "player_id": "00-0035021",
@@ -35073,26 +35285,6 @@
       "ppr_per_game": 2.89
     },
     {
-      "player_id": "00-0037291",
-      "player": "Jalen Nailor",
-      "position": "WR",
-      "recorded_games": 10,
-      "standard_total": 20.4,
-      "half_ppr_total": 28.9,
-      "ppr_total": 37.4,
-      "ppr_per_game": 3.74
-    },
-    {
-      "player_id": "00-0034837",
-      "player": "Calvin Ridley",
-      "position": "WR",
-      "recorded_games": 10,
-      "standard_total": 24.0,
-      "half_ppr_total": 30.5,
-      "ppr_total": 37.0,
-      "ppr_per_game": 3.7
-    },
-    {
       "player_id": "00-0038976",
       "player": "Marvin Mims Jr.",
       "position": "WR",
@@ -35111,16 +35303,6 @@
       "half_ppr_total": 33.5,
       "ppr_total": 37.0,
       "ppr_per_game": 4.63
-    },
-    {
-      "player_id": "00-0040879",
-      "player": "Matthew Hibner",
-      "position": "TE",
-      "recorded_games": 10,
-      "standard_total": 23.9,
-      "half_ppr_total": 30.4,
-      "ppr_total": 36.9,
-      "ppr_per_game": 3.69
     },
     {
       "player_id": "00-0036422",
@@ -35143,6 +35325,16 @@
       "ppr_per_game": 4.06
     },
     {
+      "player_id": "00-0032104",
+      "player": "Ameer Abdullah",
+      "position": "RB",
+      "recorded_games": 13,
+      "standard_total": 29.1,
+      "half_ppr_total": 32.6,
+      "ppr_total": 36.1,
+      "ppr_per_game": 2.78
+    },
+    {
       "player_id": "00-0040154",
       "player": "Tai Felton",
       "position": "WR",
@@ -35151,16 +35343,6 @@
       "half_ppr_total": 27.5,
       "ppr_total": 36.0,
       "ppr_per_game": 3.27
-    },
-    {
-      "player_id": "00-0038115",
-      "player": "Daniel Bellinger",
-      "position": "TE",
-      "recorded_games": 14,
-      "standard_total": 17.5,
-      "half_ppr_total": 26.5,
-      "ppr_total": 35.5,
-      "ppr_per_game": 2.54
     },
     {
       "player_id": "00-0041251",
@@ -35183,6 +35365,16 @@
       "ppr_per_game": 3.49
     },
     {
+      "player_id": "00-0038115",
+      "player": "Daniel Bellinger",
+      "position": "TE",
+      "recorded_games": 15,
+      "standard_total": 15.6,
+      "half_ppr_total": 25.1,
+      "ppr_total": 34.6,
+      "ppr_per_game": 2.31
+    },
+    {
       "player_id": "00-0041558",
       "player": "Sam Roush",
       "position": "TE",
@@ -35191,6 +35383,16 @@
       "half_ppr_total": 25.6,
       "ppr_total": 34.1,
       "ppr_per_game": 2.84
+    },
+    {
+      "player_id": "00-0039344",
+      "player": "Jonathon Brooks",
+      "position": "RB",
+      "recorded_games": 6,
+      "standard_total": 28.0,
+      "half_ppr_total": 31.0,
+      "ppr_total": 34.0,
+      "ppr_per_game": 5.67
     },
     {
       "player_id": "00-0040734",
@@ -35263,24 +35465,24 @@
       "ppr_per_game": 3.19
     },
     {
-      "player_id": "00-0034365",
-      "player": "Ian Thomas",
-      "position": "TE",
-      "recorded_games": 7,
-      "standard_total": 22.5,
-      "half_ppr_total": 27.0,
-      "ppr_total": 31.5,
-      "ppr_per_game": 4.5
+      "player_id": "00-0039874",
+      "player": "Jaylen Wright",
+      "position": "RB",
+      "recorded_games": 13,
+      "standard_total": 23.7,
+      "half_ppr_total": 27.7,
+      "ppr_total": 31.7,
+      "ppr_per_game": 2.44
     },
     {
-      "player_id": "00-0039344",
-      "player": "Jonathon Brooks",
-      "position": "RB",
-      "recorded_games": 5,
-      "standard_total": 25.5,
-      "half_ppr_total": 28.5,
+      "player_id": "00-0036646",
+      "player": "Simi Fehoko",
+      "position": "WR",
+      "recorded_games": 13,
+      "standard_total": 19.5,
+      "half_ppr_total": 25.5,
       "ppr_total": 31.5,
-      "ppr_per_game": 6.3
+      "ppr_per_game": 2.42
     },
     {
       "player_id": "00-0040648",
@@ -35313,14 +35515,14 @@
       "ppr_per_game": 10.29
     },
     {
-      "player_id": "00-0039874",
-      "player": "Jaylen Wright",
-      "position": "RB",
-      "recorded_games": 12,
-      "standard_total": 22.4,
-      "half_ppr_total": 26.4,
-      "ppr_total": 30.4,
-      "ppr_per_game": 2.53
+      "player_id": "00-0041056",
+      "player": "Cade Klubnik",
+      "position": "QB",
+      "recorded_games": 3,
+      "standard_total": 30.86,
+      "half_ppr_total": 30.86,
+      "ppr_total": 30.86,
+      "ppr_per_game": 10.29
     },
     {
       "player_id": "00-0041472",
@@ -35353,34 +35555,24 @@
       "ppr_per_game": 10.0
     },
     {
-      "player_id": "00-0032104",
-      "player": "Ameer Abdullah",
+      "player_id": "00-0041096",
+      "player": "Kaytron Allen",
       "position": "RB",
       "recorded_games": 12,
-      "standard_total": 22.4,
-      "half_ppr_total": 25.4,
-      "ppr_total": 28.4,
-      "ppr_per_game": 2.37
-    },
-    {
-      "player_id": "00-0036646",
-      "player": "Simi Fehoko",
-      "position": "WR",
-      "recorded_games": 12,
-      "standard_total": 18.4,
-      "half_ppr_total": 23.4,
-      "ppr_total": 28.4,
-      "ppr_per_game": 2.37
+      "standard_total": 26.0,
+      "half_ppr_total": 28.0,
+      "ppr_total": 30.0,
+      "ppr_per_game": 2.5
     },
     {
       "player_id": "00-0040618",
       "player": "Max Hurleman",
       "position": "WR",
-      "recorded_games": 5,
-      "standard_total": 18.8,
-      "half_ppr_total": 23.3,
-      "ppr_total": 27.8,
-      "ppr_per_game": 5.56
+      "recorded_games": 6,
+      "standard_total": 19.6,
+      "half_ppr_total": 24.6,
+      "ppr_total": 29.6,
+      "ppr_per_game": 4.93
     },
     {
       "player_id": "00-0036988",
@@ -35433,16 +35625,6 @@
       "ppr_per_game": 3.03
     },
     {
-      "player_id": "00-0032775",
-      "player": "Demarcus Robinson",
-      "position": "WR",
-      "recorded_games": 5,
-      "standard_total": 18.2,
-      "half_ppr_total": 22.7,
-      "ppr_total": 27.2,
-      "ppr_per_game": 5.44
-    },
-    {
       "player_id": "00-0033858",
       "player": "Jonnu Smith",
       "position": "TE",
@@ -35456,11 +35638,11 @@
       "player_id": "00-0038573",
       "player": "Derius Davis",
       "position": "WR",
-      "recorded_games": 13,
+      "recorded_games": 14,
       "standard_total": 20.0,
       "half_ppr_total": 23.5,
       "ppr_total": 27.0,
-      "ppr_per_game": 2.08
+      "ppr_per_game": 1.93
     },
     {
       "player_id": "00-0037805",
@@ -35481,6 +35663,26 @@
       "half_ppr_total": 26.56,
       "ppr_total": 26.56,
       "ppr_per_game": 13.28
+    },
+    {
+      "player_id": "00-0036252",
+      "player": "Michael Pittman",
+      "position": "WR",
+      "recorded_games": 8,
+      "standard_total": 13.5,
+      "half_ppr_total": 20.0,
+      "ppr_total": 26.5,
+      "ppr_per_game": 3.31
+    },
+    {
+      "player_id": "00-0037120",
+      "player": "Tyler Goodson",
+      "position": "RB",
+      "recorded_games": 7,
+      "standard_total": 21.2,
+      "half_ppr_total": 23.7,
+      "ppr_total": 26.2,
+      "ppr_per_game": 3.74
     },
     {
       "player_id": "00-0039912",
@@ -35513,16 +35715,6 @@
       "ppr_per_game": 1.68
     },
     {
-      "player_id": "00-0036252",
-      "player": "Michael Pittman",
-      "position": "WR",
-      "recorded_games": 7,
-      "standard_total": 13.1,
-      "half_ppr_total": 19.1,
-      "ppr_total": 25.1,
-      "ppr_per_game": 3.59
-    },
-    {
       "player_id": "00-0041069",
       "player": "Colbie Young",
       "position": "WR",
@@ -35531,6 +35723,16 @@
       "half_ppr_total": 21.5,
       "ppr_total": 25.0,
       "ppr_per_game": 3.57
+    },
+    {
+      "player_id": "00-0036906",
+      "player": "Khalil Herbert",
+      "position": "RB",
+      "recorded_games": 8,
+      "standard_total": 11.9,
+      "half_ppr_total": 18.4,
+      "ppr_total": 24.9,
+      "ppr_per_game": 3.11
     },
     {
       "player_id": "00-0036290",
@@ -35583,16 +35785,6 @@
       "ppr_per_game": 4.76
     },
     {
-      "player_id": "00-0038840",
-      "player": "Brycen Tremayne",
-      "position": "WR",
-      "recorded_games": 14,
-      "standard_total": 13.8,
-      "half_ppr_total": 18.3,
-      "ppr_total": 22.8,
-      "ppr_per_game": 1.63
-    },
-    {
       "player_id": "00-0041067",
       "player": "Bryce Lance",
       "position": "WR",
@@ -35603,14 +35795,24 @@
       "ppr_per_game": 2.07
     },
     {
-      "player_id": "00-0037120",
-      "player": "Tyler Goodson",
+      "player_id": "00-0038840",
+      "player": "Brycen Tremayne",
+      "position": "WR",
+      "recorded_games": 15,
+      "standard_total": 12.2,
+      "half_ppr_total": 17.2,
+      "ppr_total": 22.2,
+      "ppr_per_game": 1.48
+    },
+    {
+      "player_id": "00-0039407",
+      "player": "Dylan Laube",
       "position": "RB",
-      "recorded_games": 6,
-      "standard_total": 18.6,
-      "half_ppr_total": 20.6,
-      "ppr_total": 22.6,
-      "ppr_per_game": 3.77
+      "recorded_games": 15,
+      "standard_total": 16.1,
+      "half_ppr_total": 19.1,
+      "ppr_total": 22.1,
+      "ppr_per_game": 1.47
     },
     {
       "player_id": "00-0038098",
@@ -35643,16 +35845,6 @@
       "ppr_per_game": 1.98
     },
     {
-      "player_id": "00-0036906",
-      "player": "Khalil Herbert",
-      "position": "RB",
-      "recorded_games": 7,
-      "standard_total": 10.7,
-      "half_ppr_total": 16.2,
-      "ppr_total": 21.7,
-      "ppr_per_game": 3.1
-    },
-    {
       "player_id": "00-0038619",
       "player": "Andrei Iosivas",
       "position": "WR",
@@ -35661,16 +35853,6 @@
       "half_ppr_total": 17.2,
       "ppr_total": 21.7,
       "ppr_per_game": 4.34
-    },
-    {
-      "player_id": "00-0041096",
-      "player": "Kaytron Allen",
-      "position": "RB",
-      "recorded_games": 11,
-      "standard_total": 17.5,
-      "half_ppr_total": 19.5,
-      "ppr_total": 21.5,
-      "ppr_per_game": 1.95
     },
     {
       "player_id": "00-0036626",
@@ -35723,24 +35905,24 @@
       "ppr_per_game": 2.04
     },
     {
-      "player_id": "00-0039407",
-      "player": "Dylan Laube",
-      "position": "RB",
-      "recorded_games": 14,
-      "standard_total": 15.2,
-      "half_ppr_total": 17.7,
-      "ppr_total": 20.2,
-      "ppr_per_game": 1.44
+      "player_id": "00-0040184",
+      "player": "KeAndre Lambert-Smith",
+      "position": "WR",
+      "recorded_games": 8,
+      "standard_total": 11.1,
+      "half_ppr_total": 15.6,
+      "ppr_total": 20.1,
+      "ppr_per_game": 2.51
     },
     {
       "player_id": "00-0036429",
       "player": "Charlie Woerner",
       "position": "TE",
-      "recorded_games": 11,
+      "recorded_games": 12,
       "standard_total": 12.8,
       "half_ppr_total": 16.3,
       "ppr_total": 19.8,
-      "ppr_per_game": 1.8
+      "ppr_per_game": 1.65
     },
     {
       "player_id": "00-0039847",
@@ -35793,14 +35975,34 @@
       "ppr_per_game": 1.63
     },
     {
+      "player_id": "00-0036463",
+      "player": "Chris Blair",
+      "position": "WR",
+      "recorded_games": 11,
+      "standard_total": 11.4,
+      "half_ppr_total": 15.4,
+      "ppr_total": 19.4,
+      "ppr_per_game": 1.76
+    },
+    {
+      "player_id": "00-0041094",
+      "player": "Bauer Sharp",
+      "position": "TE",
+      "recorded_games": 13,
+      "standard_total": 10.4,
+      "half_ppr_total": 14.9,
+      "ppr_total": 19.4,
+      "ppr_per_game": 1.49
+    },
+    {
       "player_id": "00-0036887",
       "player": "Luke Farrell",
       "position": "TE",
-      "recorded_games": 11,
+      "recorded_games": 12,
       "standard_total": 12.3,
       "half_ppr_total": 15.8,
       "ppr_total": 19.3,
-      "ppr_per_game": 1.75
+      "ppr_per_game": 1.61
     },
     {
       "player_id": "00-0040737",
@@ -35833,16 +36035,6 @@
       "ppr_per_game": 3.72
     },
     {
-      "player_id": "00-0040184",
-      "player": "KeAndre Lambert-Smith",
-      "position": "WR",
-      "recorded_games": 7,
-      "standard_total": 10.6,
-      "half_ppr_total": 14.6,
-      "ppr_total": 18.6,
-      "ppr_per_game": 2.66
-    },
-    {
       "player_id": "00-0036259",
       "player": "Jauan Jennings",
       "position": "WR",
@@ -35851,16 +36043,6 @@
       "half_ppr_total": 13.4,
       "ppr_total": 18.4,
       "ppr_per_game": 2.3
-    },
-    {
-      "player_id": "00-0041094",
-      "player": "Bauer Sharp",
-      "position": "TE",
-      "recorded_games": 12,
-      "standard_total": 10.4,
-      "half_ppr_total": 14.4,
-      "ppr_total": 18.4,
-      "ppr_per_game": 1.53
     },
     {
       "player_id": "00-0038824",
@@ -35943,6 +36125,16 @@
       "ppr_per_game": 2.83
     },
     {
+      "player_id": "00-0040568",
+      "player": "Lan Larison",
+      "position": "RB",
+      "recorded_games": 9,
+      "standard_total": 13.0,
+      "half_ppr_total": 15.0,
+      "ppr_total": 17.0,
+      "ppr_per_game": 1.89
+    },
+    {
       "player_id": "00-0031236",
       "player": "Brandin Cooks",
       "position": "WR",
@@ -35956,11 +36148,11 @@
       "player_id": "00-0036630",
       "player": "Tylan Wallace",
       "position": "WR",
-      "recorded_games": 9,
+      "recorded_games": 10,
       "standard_total": 7.7,
       "half_ppr_total": 12.2,
       "ppr_total": 16.7,
-      "ppr_per_game": 1.86
+      "ppr_per_game": 1.67
     },
     {
       "player_id": "00-0030061",
@@ -35973,14 +36165,14 @@
       "ppr_per_game": 2.73
     },
     {
-      "player_id": "00-0036463",
-      "player": "Chris Blair",
-      "position": "WR",
-      "recorded_games": 10,
-      "standard_total": 10.4,
-      "half_ppr_total": 13.4,
+      "player_id": "00-0040429",
+      "player": "Josh Williams",
+      "position": "RB",
+      "recorded_games": 5,
+      "standard_total": 9.4,
+      "half_ppr_total": 12.9,
       "ppr_total": 16.4,
-      "ppr_per_game": 1.64
+      "ppr_per_game": 3.28
     },
     {
       "player_id": "00-0041099",
@@ -36003,6 +36195,26 @@
       "ppr_per_game": 4.08
     },
     {
+      "player_id": "00-0038710",
+      "player": "Blake Whiteheart",
+      "position": "TE",
+      "recorded_games": 12,
+      "standard_total": 11.3,
+      "half_ppr_total": 13.8,
+      "ppr_total": 16.3,
+      "ppr_per_game": 1.36
+    },
+    {
+      "player_id": "00-0035208",
+      "player": "Olamide Zaccheaus",
+      "position": "WR",
+      "recorded_games": 12,
+      "standard_total": 6.2,
+      "half_ppr_total": 11.2,
+      "ppr_total": 16.2,
+      "ppr_per_game": 1.35
+    },
+    {
       "player_id": "00-0036972",
       "player": "Mac Jones",
       "position": "QB",
@@ -36023,16 +36235,6 @@
       "ppr_per_game": 1.25
     },
     {
-      "player_id": "00-0040429",
-      "player": "Josh Williams",
-      "position": "RB",
-      "recorded_games": 4,
-      "standard_total": 8.9,
-      "half_ppr_total": 12.4,
-      "ppr_total": 15.9,
-      "ppr_per_game": 3.97
-    },
-    {
       "player_id": "00-0039855",
       "player": "Jalen McMillan",
       "position": "WR",
@@ -36051,6 +36253,16 @@
       "half_ppr_total": 13.8,
       "ppr_total": 15.3,
       "ppr_per_game": 3.83
+    },
+    {
+      "player_id": "00-0038547",
+      "player": "Luke Schoonmaker",
+      "position": "TE",
+      "recorded_games": 7,
+      "standard_total": 7.3,
+      "half_ppr_total": 11.3,
+      "ppr_total": 15.3,
+      "ppr_per_game": 2.19
     },
     {
       "player_id": "00-0039875",
@@ -36091,26 +36303,6 @@
       "half_ppr_total": 13.2,
       "ppr_total": 15.2,
       "ppr_per_game": 3.8
-    },
-    {
-      "player_id": "00-0038710",
-      "player": "Blake Whiteheart",
-      "position": "TE",
-      "recorded_games": 11,
-      "standard_total": 10.8,
-      "half_ppr_total": 12.8,
-      "ppr_total": 14.8,
-      "ppr_per_game": 1.35
-    },
-    {
-      "player_id": "00-0040568",
-      "player": "Lan Larison",
-      "position": "RB",
-      "recorded_games": 8,
-      "standard_total": 10.8,
-      "half_ppr_total": 12.8,
-      "ppr_total": 14.8,
-      "ppr_per_game": 1.85
     },
     {
       "player_id": "00-0041326",
@@ -36226,31 +36418,21 @@
       "player_id": "00-0041561",
       "player": "Carson Beck",
       "position": "QB",
-      "recorded_games": 2,
-      "standard_total": 12.96,
-      "half_ppr_total": 12.96,
-      "ppr_total": 12.96,
-      "ppr_per_game": 6.48
-    },
-    {
-      "player_id": "00-0038547",
-      "player": "Luke Schoonmaker",
-      "position": "TE",
-      "recorded_games": 6,
-      "standard_total": 6.7,
-      "half_ppr_total": 9.7,
-      "ppr_total": 12.7,
-      "ppr_per_game": 2.12
+      "recorded_games": 3,
+      "standard_total": 13.0,
+      "half_ppr_total": 13.0,
+      "ppr_total": 13.0,
+      "ppr_per_game": 4.33
     },
     {
       "player_id": "00-0040644",
       "player": "Trevor Etienne",
       "position": "RB",
-      "recorded_games": 10,
+      "recorded_games": 11,
       "standard_total": 7.6,
       "half_ppr_total": 10.1,
       "ppr_total": 12.6,
-      "ppr_per_game": 1.26
+      "ppr_per_game": 1.15
     },
     {
       "player_id": "00-0035662",
@@ -36283,16 +36465,6 @@
       "ppr_per_game": 2.48
     },
     {
-      "player_id": "00-0035208",
-      "player": "Olamide Zaccheaus",
-      "position": "WR",
-      "recorded_games": 11,
-      "standard_total": 4.3,
-      "half_ppr_total": 8.3,
-      "ppr_total": 12.3,
-      "ppr_per_game": 1.12
-    },
-    {
       "player_id": "00-0037664",
       "player": "Alec Pierce",
       "position": "WR",
@@ -36313,32 +36485,42 @@
       "ppr_per_game": 4.05
     },
     {
+      "player_id": "00-0038738",
+      "player": "Hunter Luepke",
+      "position": "RB",
+      "recorded_games": 13,
+      "standard_total": 6.0,
+      "half_ppr_total": 9.0,
+      "ppr_total": 12.0,
+      "ppr_per_game": 0.92
+    },
+    {
       "player_id": "00-0041041",
       "player": "Oscar Delp",
       "position": "TE",
-      "recorded_games": 10,
+      "recorded_games": 11,
       "standard_total": 4.8,
       "half_ppr_total": 8.3,
       "ppr_total": 11.8,
-      "ppr_per_game": 1.18
-    },
-    {
-      "player_id": "00-0041056",
-      "player": "Cade Klubnik",
-      "position": "QB",
-      "recorded_games": 2,
-      "standard_total": 11.76,
-      "half_ppr_total": 11.76,
-      "ppr_total": 11.76,
-      "ppr_per_game": 5.88
+      "ppr_per_game": 1.07
     },
     {
       "player_id": "00-0036331",
       "player": "Devin Duvernay",
       "position": "WR",
-      "recorded_games": 13,
+      "recorded_games": 14,
       "standard_total": 5.7,
       "half_ppr_total": 8.7,
+      "ppr_total": 11.7,
+      "ppr_per_game": 0.84
+    },
+    {
+      "player_id": "00-0039365",
+      "player": "Jacob Cowing",
+      "position": "WR",
+      "recorded_games": 13,
+      "standard_total": 6.7,
+      "half_ppr_total": 9.2,
       "ppr_total": 11.7,
       "ppr_per_game": 0.9
     },
@@ -36363,16 +36545,6 @@
       "ppr_per_game": 2.28
     },
     {
-      "player_id": "00-0039365",
-      "player": "Jacob Cowing",
-      "position": "WR",
-      "recorded_games": 12,
-      "standard_total": 6.4,
-      "half_ppr_total": 8.9,
-      "ppr_total": 11.4,
-      "ppr_per_game": 0.95
-    },
-    {
       "player_id": "00-0041117",
       "player": "Athan Kaliakmanis",
       "position": "QB",
@@ -36383,14 +36555,24 @@
       "ppr_per_game": 11.04
     },
     {
-      "player_id": "00-0038738",
-      "player": "Hunter Luepke",
-      "position": "RB",
-      "recorded_games": 12,
-      "standard_total": 4.9,
-      "half_ppr_total": 7.9,
+      "player_id": "00-0039920",
+      "player": "Malachi Corley",
+      "position": "WR",
+      "recorded_games": 14,
+      "standard_total": 5.9,
+      "half_ppr_total": 8.4,
       "ppr_total": 10.9,
-      "ppr_per_game": 0.91
+      "ppr_per_game": 0.78
+    },
+    {
+      "player_id": "00-0040876",
+      "player": "Elijah Sarratt",
+      "position": "WR",
+      "recorded_games": 3,
+      "standard_total": 8.9,
+      "half_ppr_total": 9.9,
+      "ppr_total": 10.9,
+      "ppr_per_game": 3.63
     },
     {
       "player_id": "00-0041084",
@@ -36476,11 +36658,11 @@
       "player_id": "00-0039062",
       "player": "Jonathan Mingo",
       "position": "WR",
-      "recorded_games": 7,
+      "recorded_games": 8,
       "standard_total": 5.3,
       "half_ppr_total": 7.3,
       "ppr_total": 9.3,
-      "ppr_per_game": 1.33
+      "ppr_per_game": 1.16
     },
     {
       "player_id": "00-0040238",
@@ -36576,21 +36758,11 @@
       "player_id": "00-0037317",
       "player": "Nick Muse",
       "position": "TE",
-      "recorded_games": 8,
+      "recorded_games": 9,
       "standard_total": 6.2,
       "half_ppr_total": 7.2,
       "ppr_total": 8.2,
-      "ppr_per_game": 1.02
-    },
-    {
-      "player_id": "00-0039920",
-      "player": "Malachi Corley",
-      "position": "WR",
-      "recorded_games": 13,
-      "standard_total": 4.2,
-      "half_ppr_total": 6.2,
-      "ppr_total": 8.2,
-      "ppr_per_game": 0.63
+      "ppr_per_game": 0.91
     },
     {
       "player_id": "00-0035039",
@@ -36606,11 +36778,11 @@
       "player_id": "00-0040177",
       "player": "Jordan James",
       "position": "RB",
-      "recorded_games": 11,
+      "recorded_games": 12,
       "standard_total": 7.0,
       "half_ppr_total": 7.5,
       "ppr_total": 8.0,
-      "ppr_per_game": 0.73
+      "ppr_per_game": 0.67
     },
     {
       "player_id": "00-0036775",
@@ -36683,6 +36855,16 @@
       "ppr_per_game": 0.57
     },
     {
+      "player_id": "00-0037282",
+      "player": "James Mitchell",
+      "position": "TE",
+      "recorded_games": 3,
+      "standard_total": 4.3,
+      "half_ppr_total": 5.8,
+      "ppr_total": 7.3,
+      "ppr_per_game": 2.43
+    },
+    {
       "player_id": "00-0039359",
       "player": "Cade Stover",
       "position": "TE",
@@ -36723,6 +36905,26 @@
       "ppr_per_game": 2.27
     },
     {
+      "player_id": "00-0038409",
+      "player": "Lew Nichols III",
+      "position": "RB",
+      "recorded_games": 12,
+      "standard_total": 5.8,
+      "half_ppr_total": 6.3,
+      "ppr_total": 6.8,
+      "ppr_per_game": 0.57
+    },
+    {
+      "player_id": "00-0041565",
+      "player": "Drew Allar",
+      "position": "QB",
+      "recorded_games": 1,
+      "standard_total": 6.78,
+      "half_ppr_total": 6.78,
+      "ppr_total": 6.78,
+      "ppr_per_game": 6.78
+    },
+    {
       "player_id": "00-0040311",
       "player": "Theo Wease Jr.",
       "position": "WR",
@@ -36741,16 +36943,6 @@
       "half_ppr_total": 4.6,
       "ppr_total": 6.6,
       "ppr_per_game": 1.32
-    },
-    {
-      "player_id": "00-0038409",
-      "player": "Lew Nichols III",
-      "position": "RB",
-      "recorded_games": 11,
-      "standard_total": 5.4,
-      "half_ppr_total": 5.9,
-      "ppr_total": 6.4,
-      "ppr_per_game": 0.58
     },
     {
       "player_id": "00-0039146",
@@ -36781,16 +36973,6 @@
       "half_ppr_total": 4.6,
       "ppr_total": 6.1,
       "ppr_per_game": 2.03
-    },
-    {
-      "player_id": "00-0037282",
-      "player": "James Mitchell",
-      "position": "TE",
-      "recorded_games": 2,
-      "standard_total": 4.0,
-      "half_ppr_total": 5.0,
-      "ppr_total": 6.0,
-      "ppr_per_game": 3.0
     },
     {
       "player_id": "00-0039710",
@@ -36826,11 +37008,11 @@
       "player_id": "00-0037093",
       "player": "Dareke Young",
       "position": "WR",
-      "recorded_games": 11,
+      "recorded_games": 12,
       "standard_total": 3.6,
       "half_ppr_total": 4.6,
       "ppr_total": 5.6,
-      "ppr_per_game": 0.51
+      "ppr_per_game": 0.47
     },
     {
       "player_id": "00-0037132",
@@ -36891,6 +37073,16 @@
       "half_ppr_total": 4.6,
       "ppr_total": 5.1,
       "ppr_per_game": 2.55
+    },
+    {
+      "player_id": "00-0041131",
+      "player": "Carsen Ryan",
+      "position": "TE",
+      "recorded_games": 5,
+      "standard_total": 3.0,
+      "half_ppr_total": 4.0,
+      "ppr_total": 5.0,
+      "ppr_per_game": 1.0
     },
     {
       "player_id": "00-0039050",
@@ -36956,11 +37148,11 @@
       "player_id": "00-0033757",
       "player": "Robert Tonyan",
       "position": "TE",
-      "recorded_games": 4,
+      "recorded_games": 5,
       "standard_total": 1.1,
       "half_ppr_total": 2.6,
       "ppr_total": 4.1,
-      "ppr_per_game": 1.02
+      "ppr_per_game": 0.82
     },
     {
       "player_id": "00-0037524",
@@ -36993,6 +37185,16 @@
       "ppr_per_game": 2.0
     },
     {
+      "player_id": "00-0041129",
+      "player": "Jam Miller",
+      "position": "RB",
+      "recorded_games": 3,
+      "standard_total": 3.0,
+      "half_ppr_total": 3.5,
+      "ppr_total": 4.0,
+      "ppr_per_game": 1.33
+    },
+    {
       "player_id": "00-0041176",
       "player": "Jaden Bradley",
       "position": "WR",
@@ -37016,11 +37218,11 @@
       "player_id": "00-0033589",
       "player": "David Moore",
       "position": "WR",
-      "recorded_games": 7,
+      "recorded_games": 8,
       "standard_total": 2.7,
       "half_ppr_total": 3.2,
       "ppr_total": 3.7,
-      "ppr_per_game": 0.53
+      "ppr_per_game": 0.46
     },
     {
       "player_id": "00-0041376",
@@ -37031,16 +37233,6 @@
       "half_ppr_total": 3.2,
       "ppr_total": 3.7,
       "ppr_per_game": 0.93
-    },
-    {
-      "player_id": "00-0041129",
-      "player": "Jam Miller",
-      "position": "RB",
-      "recorded_games": 2,
-      "standard_total": 2.6,
-      "half_ppr_total": 3.1,
-      "ppr_total": 3.6,
-      "ppr_per_game": 1.8
     },
     {
       "player_id": "00-0038930",
@@ -37116,11 +37308,11 @@
       "player_id": "00-0040959",
       "player": "Jaydn Ott",
       "position": "RB",
-      "recorded_games": 6,
+      "recorded_games": 7,
       "standard_total": 3.1,
       "half_ppr_total": 3.1,
       "ppr_total": 3.1,
-      "ppr_per_game": 0.52
+      "ppr_per_game": 0.44
     },
     {
       "player_id": "00-0036187",
@@ -37151,16 +37343,6 @@
       "half_ppr_total": 2.4,
       "ppr_total": 2.9,
       "ppr_per_game": 0.72
-    },
-    {
-      "player_id": "00-0041131",
-      "player": "Carsen Ryan",
-      "position": "TE",
-      "recorded_games": 4,
-      "standard_total": 1.8,
-      "half_ppr_total": 2.3,
-      "ppr_total": 2.8,
-      "ppr_per_game": 0.7
     },
     {
       "player_id": "00-0033897",
@@ -37216,11 +37398,11 @@
       "player_id": "00-0039796",
       "player": "Rasheen Ali",
       "position": "RB",
-      "recorded_games": 10,
+      "recorded_games": 11,
       "standard_total": 2.4,
       "half_ppr_total": 2.4,
       "ppr_total": 2.4,
-      "ppr_per_game": 0.24
+      "ppr_per_game": 0.22
     },
     {
       "player_id": "00-0040894",
@@ -37241,16 +37423,6 @@
       "half_ppr_total": 2.32,
       "ppr_total": 2.32,
       "ppr_per_game": 2.32
-    },
-    {
-      "player_id": "00-0040876",
-      "player": "Elijah Sarratt",
-      "position": "WR",
-      "recorded_games": 2,
-      "standard_total": 1.3,
-      "half_ppr_total": 1.8,
-      "ppr_total": 2.3,
-      "ppr_per_game": 1.15
     },
     {
       "player_id": "00-0041550",
@@ -37376,11 +37548,11 @@
       "player_id": "00-0036590",
       "player": "Quintin Morris",
       "position": "TE",
-      "recorded_games": 9,
+      "recorded_games": 10,
       "standard_total": 0.7,
       "half_ppr_total": 1.2,
       "ppr_total": 1.7,
-      "ppr_per_game": 0.19
+      "ppr_per_game": 0.17
     },
     {
       "player_id": "00-0037231",
@@ -37453,6 +37625,16 @@
       "ppr_per_game": 0.2
     },
     {
+      "player_id": "00-0040259",
+      "player": "Gage Larvadain",
+      "position": "WR",
+      "recorded_games": 3,
+      "standard_total": 0.6,
+      "half_ppr_total": 1.1,
+      "ppr_total": 1.6,
+      "ppr_per_game": 0.53
+    },
+    {
       "player_id": "00-0040432",
       "player": "Beaux Collins",
       "position": "WR",
@@ -37503,6 +37685,16 @@
       "ppr_per_game": 0.47
     },
     {
+      "player_id": "00-0038614",
+      "player": "Scott Matlock",
+      "position": "RB",
+      "recorded_games": 4,
+      "standard_total": 0.4,
+      "half_ppr_total": 0.9,
+      "ppr_total": 1.4,
+      "ppr_per_game": 0.35
+    },
+    {
       "player_id": "00-0038938",
       "player": "Jalin Hyatt",
       "position": "WR",
@@ -37541,6 +37733,16 @@
       "half_ppr_total": 0.8,
       "ppr_total": 1.3,
       "ppr_per_game": 0.11
+    },
+    {
+      "player_id": "00-0040488",
+      "player": "Carter Runyon",
+      "position": "TE",
+      "recorded_games": 2,
+      "standard_total": 0.3,
+      "half_ppr_total": 0.8,
+      "ppr_total": 1.3,
+      "ppr_per_game": 0.65
     },
     {
       "player_id": "00-0038519",
@@ -37606,11 +37808,11 @@
       "player_id": "00-0038040",
       "player": "Zamir White",
       "position": "RB",
-      "recorded_games": 2,
+      "recorded_games": 3,
       "standard_total": 0.5,
       "half_ppr_total": 0.5,
       "ppr_total": 0.5,
-      "ppr_per_game": 0.25
+      "ppr_per_game": 0.17
     },
     {
       "player_id": "00-0040206",
@@ -37626,11 +37828,11 @@
       "player_id": "00-0035567",
       "player": "Craig Reynolds",
       "position": "RB",
-      "recorded_games": 1,
+      "recorded_games": 2,
       "standard_total": 0.4,
       "half_ppr_total": 0.4,
       "ppr_total": 0.4,
-      "ppr_per_game": 0.4
+      "ppr_per_game": 0.2
     },
     {
       "player_id": "00-0041178",
@@ -37676,11 +37878,11 @@
       "player_id": "00-0040205",
       "player": "Kalel Mullings",
       "position": "RB",
-      "recorded_games": 1,
+      "recorded_games": 2,
       "standard_total": 0.3,
       "half_ppr_total": 0.3,
       "ppr_total": 0.3,
-      "ppr_per_game": 0.3
+      "ppr_per_game": 0.15
     },
     {
       "player_id": "00-0039631",
@@ -37726,6 +37928,16 @@
       "player_id": "00-0032208",
       "player": "Phillip Dorsett",
       "position": "WR",
+      "recorded_games": 1,
+      "standard_total": 0.0,
+      "half_ppr_total": 0.0,
+      "ppr_total": 0.0,
+      "ppr_per_game": 0.0
+    },
+    {
+      "player_id": "00-0032394",
+      "player": "Nick Vannett",
+      "position": "TE",
       "recorded_games": 1,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
@@ -37806,7 +38018,7 @@
       "player_id": "00-0036345",
       "player": "K.J. Osborn",
       "position": "WR",
-      "recorded_games": 3,
+      "recorded_games": 4,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
@@ -37856,7 +38068,7 @@
       "player_id": "00-0036842",
       "player": "Kene Nwangwu",
       "position": "RB",
-      "recorded_games": 8,
+      "recorded_games": 9,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
@@ -37896,7 +38108,7 @@
       "player_id": "00-0037340",
       "player": "Zaire Mitchell-Paden",
       "position": "TE",
-      "recorded_games": 5,
+      "recorded_games": 6,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
@@ -37916,7 +38128,7 @@
       "player_id": "00-0037594",
       "player": "Julius Chestnut",
       "position": "RB",
-      "recorded_games": 11,
+      "recorded_games": 12,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
@@ -37973,20 +38185,10 @@
       "ppr_per_game": 0.0
     },
     {
-      "player_id": "00-0038614",
-      "player": "Scott Matlock",
-      "position": "RB",
-      "recorded_games": 3,
-      "standard_total": 0.0,
-      "half_ppr_total": 0.0,
-      "ppr_total": 0.0,
-      "ppr_per_game": 0.0
-    },
-    {
       "player_id": "00-0038643",
       "player": "Brayden Willis",
       "position": "TE",
-      "recorded_games": 10,
+      "recorded_games": 11,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
@@ -37996,7 +38198,7 @@
       "player_id": "00-0038740",
       "player": "Jalen Cropper",
       "position": "WR",
-      "recorded_games": 3,
+      "recorded_games": 4,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
@@ -38103,18 +38305,18 @@
       "ppr_per_game": 0.0
     },
     {
-      "player_id": "00-0040259",
-      "player": "Gage Larvadain",
+      "player_id": "00-0040265",
+      "player": "Ja'Seem Reed",
       "position": "WR",
-      "recorded_games": 2,
+      "recorded_games": 1,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
       "ppr_per_game": 0.0
     },
     {
-      "player_id": "00-0040265",
-      "player": "Ja'Seem Reed",
+      "player_id": "00-0040302",
+      "player": "A.J. Henning",
       "position": "WR",
       "recorded_games": 1,
       "standard_total": 0.0,
@@ -38153,9 +38355,19 @@
       "ppr_per_game": 0.0
     },
     {
-      "player_id": "00-0040488",
-      "player": "Carter Runyon",
-      "position": "TE",
+      "player_id": "00-0040438",
+      "player": "Antwane Wells Jr.",
+      "position": "WR",
+      "recorded_games": 1,
+      "standard_total": 0.0,
+      "half_ppr_total": 0.0,
+      "ppr_total": 0.0,
+      "ppr_per_game": 0.0
+    },
+    {
+      "player_id": "00-0040461",
+      "player": "Luke Grimm",
+      "position": "WR",
       "recorded_games": 1,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
@@ -38166,7 +38378,7 @@
       "player_id": "00-0040534",
       "player": "Ke'Shawn Williams",
       "position": "WR",
-      "recorded_games": 3,
+      "recorded_games": 4,
       "standard_total": 0.0,
       "half_ppr_total": 0.0,
       "ppr_total": 0.0,
@@ -38366,11 +38578,11 @@
       "player_id": "00-0041123",
       "player": "Behren Morton",
       "position": "QB",
-      "recorded_games": 1,
+      "recorded_games": 2,
       "standard_total": -0.3,
       "half_ppr_total": -0.3,
       "ppr_total": -0.3,
-      "ppr_per_game": -0.3
+      "ppr_per_game": -0.15
     },
     {
       "player_id": "00-0040981",
@@ -38411,6 +38623,16 @@
       "half_ppr_total": -2.3,
       "ppr_total": -2.3,
       "ppr_per_game": -0.77
+    },
+    {
+      "player_id": "00-0040203",
+      "player": "Will Howard",
+      "position": "QB",
+      "recorded_games": 1,
+      "standard_total": -3.36,
+      "half_ppr_total": -3.36,
+      "ppr_total": -3.36,
+      "ppr_per_game": -3.36
     }
   ]
 }
