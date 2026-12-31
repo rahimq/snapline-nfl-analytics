@@ -2707,6 +2707,7 @@ player_id,player_display_name,position,game_id,team,week,passing_yards,passing_t
 00-0030506,Travis Kelce,TE,2026_09_NYJ_KC,KC,9,0,0,0,1,1,72,0,4,0,0,0,0,0,0,0
 00-0030565,Geno Smith,QB,2026_09_NYJ_KC,NYJ,9,165,0,0,8,0,0,0,0,0,0,0,0,0,0,0
 00-0031236,Brandin Cooks,WR,2026_09_LV_SF,SF,9,0,0,0,0,0,25,0,2,0,0,0,0,0,0,0
+00-0031484,Chris Manhertz,TE,2026_09_NYG_PHI,NYG,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 00-0031503,Jameis Winston,QB,2026_09_NYG_PHI,NYG,9,71,1,0,11,0,0,0,0,0,0,0,0,0,0,0
 00-0031588,Stefon Diggs,WR,2026_09_LA_WAS,WAS,9,0,0,0,0,0,51,0,3,0,0,0,0,0,0,0
 00-0031610,Darren Waller,TE,2026_09_DEN_CAR,CAR,9,0,0,0,0,0,90,1,8,0,0,0,0,0,0,0
